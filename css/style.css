@@ -1,0 +1,40 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+:root{
+
+    --red:#D6001C;
+    --black:#050505;
+    --white:#ffffff;
+    --gray:#a8a8a8;
+
+}
+
+button{
+
+    cursor:pointer;
+    border:none;
+    transition:.35s;
+
+}

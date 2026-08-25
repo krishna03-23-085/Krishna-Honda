@@ -1,0 +1,500 @@
+/* ---------- CINEMATIC INTRO ---------- */
+
+#intro-screen{
+
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    z-index:9999;
+    transition:1s;
+}
+
+#skipIntro{
+
+    position:absolute;
+    top:30px;
+    right:40px;
+
+    padding:12px 24px;
+
+    background:rgba(255,255,255,.1);
+    color:white;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:40px;
+    backdrop-filter:blur(15px);
+}
+
+#skipIntro:hover{
+
+    background:var(--red);
+
+}
+
+.garage-door{
+
+    position:absolute;
+    inset:0;
+    background:linear-gradient(#0b0b0b,#171717);
+    animation:garageOpen 4s ease forwards;
+}
+
+.intro-logo{
+
+    position:relative;
+    z-index:5;
+    text-align:center;
+
+}
+
+.intro-logo h2{
+
+    font-size:4rem;
+    color:var(--red);
+    letter-spacing:5px;
+    font-family:'Bebas Neue',sans-serif;
+}
+
+.intro-logo p{
+
+    color:#ddd;
+    letter-spacing:8px;
+    text-transform:uppercase;
+
+}
+
+@keyframes garageOpen{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    100%{
+
+        transform:translateY(-100%);
+
+    }
+
+}
+
+/* ---------- NAVBAR ---------- */
+
+.navbar{
+
+    width:100%;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:fixed;
+    top:0;
+
+    background:rgba(0,0,0,.2);
+    backdrop-filter:blur(20px);
+
+    z-index:99;
+}
+
+.logo{
+
+    font-size:2rem;
+    font-weight:700;
+}
+
+.logo span{
+
+    color:var(--red);
+
+}
+
+nav{
+
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+
+    color:white;
+    font-weight:500;
+    position:relative;
+}
+
+nav a::after{
+
+    content:"";
+    width:0;
+    height:2px;
+    background:var(--red);
+
+    position:absolute;
+    left:0;
+    bottom:-6px;
+
+    transition:.3s;
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+.nav-btn{
+
+    background:var(--red);
+    color:white;
+    padding:12px 24px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+
+    height:100vh;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    padding:0 8%;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:
+    radial-gradient(circle at right,#D6001C33,transparent 55%),
+    linear-gradient(#00000066,#000000dd);
+
+    z-index:0;
+}
+
+.hero-content{
+
+    position:relative;
+    z-index:3;
+}
+
+.sub-title{
+
+    color:var(--red);
+    letter-spacing:5px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+
+    font-size:7rem;
+    line-height:.9;
+    font-family:'Bebas Neue',sans-serif;
+}
+
+.hero h1 span{
+
+    color:var(--red);
+}
+
+.hero-description{
+
+    margin:25px 0;
+    color:#cfcfcf;
+    max-width:480px;
+}
+
+.hero-buttons{
+
+    display:flex;
+    gap:20px;
+}
+
+.primary-btn{
+
+    background:var(--red);
+    color:white;
+    padding:16px 36px;
+    border-radius:40px;
+}
+
+.secondary-btn{
+
+    background:transparent;
+    border:2px solid var(--red);
+    color:white;
+    padding:16px 36px;
+    border-radius:40px;
+}
+
+.hero-bike{
+
+    position:relative;
+    z-index:2;
+}
+
+.hero-bike img{
+
+    width:700px;
+    animation:floatBike 5s ease-in-out infinite;
+}
+
+@keyframes floatBike{
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+}
+
+/* ===========================================
+   WHY KRISHNA HONDA
+=========================================== */
+
+.why-honda{
+
+    padding:120px 8%;
+    background:#050505;
+
+}
+
+.section-heading{
+
+    text-align:center;
+    margin-bottom:70px;
+
+}
+
+.section-subtitle{
+
+    color:#D6001C;
+    letter-spacing:4px;
+    font-size:.9rem;
+    margin-bottom:15px;
+    text-transform:uppercase;
+
+}
+
+.section-heading h2{
+
+    font-size:3rem;
+    margin-bottom:20px;
+    font-weight:700;
+
+}
+
+.section-description{
+
+    max-width:700px;
+    margin:auto;
+    color:#AFAFAF;
+    line-height:1.8;
+
+}
+
+/* FEATURE GRID */
+
+.features-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+
+}
+
+.feature-card{
+
+    padding:35px;
+
+    border-radius:24px;
+
+    background:linear-gradient(
+        180deg,
+        rgba(255,255,255,.05),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    transition:.4s ease;
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+.feature-card::before{
+
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(214,0,28,.08),
+        transparent
+    );
+
+    transform:translateX(-100%);
+    transition:.6s;
+
+}
+
+.feature-card:hover::before{
+
+    transform:translateX(100%);
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#D6001C;
+
+    box-shadow:0 20px 40px rgba(214,0,28,.18);
+
+}
+
+.feature-icon{
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    background:#1A1A1A;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:25px;
+
+}
+
+.feature-icon i{
+
+    color:#D6001C;
+    font-size:2rem;
+
+}
+
+.feature-card h3{
+
+    margin-bottom:15px;
+    font-size:1.3rem;
+
+}
+
+.feature-card p{
+
+    color:#BEBEBE;
+    line-height:1.8;
+
+}
+
+/* DEALERSHIP STATS */
+
+.dealer-stats{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-top:80px;
+
+}
+
+.dealer-card{
+
+    padding:30px 20px;
+    text-align:center;
+
+    background:#101010;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    transition:.35s;
+
+}
+
+.dealer-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#D6001C;
+
+    box-shadow:0 15px 35px rgba(214,0,28,.18);
+
+}
+
+.dealer-card h2{
+
+    font-size:2.7rem;
+    color:#D6001C;
+    margin-bottom:12px;
+
+}
+
+.dealer-card p{
+
+    color:#BDBDBD;
+    letter-spacing:1px;
+
+}
+
+/* ---------- STATS ---------- */
+
+.stats{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+
+    padding:60px 8%;
+}
+
+.card{
+
+    background:#101010;
+    border:1px solid #202020;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+.card h2{
+
+    color:var(--red);
+    font-size:2rem;
+}
