@@ -9,7 +9,6 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 
   <!-- Remix Icons -->
@@ -23,33 +22,27 @@
 
 <body>
 
-<!-- ================= CINEMATIC INTRO ================= -->
+  <!-- ================= CINEMATIC INTRO ================= -->
 
-<section id="intro-screen">
+  <section id="intro-screen">
 
-    <!-- Skip Button -->
     <button id="skipIntro">
-        SKIP INTRO <i class="ri-arrow-right-line"></i>
+      SKIP INTRO <i class="ri-arrow-right-line"></i>
     </button>
 
-    <!-- Animated Garage Door -->
     <div class="garage-door"></div>
-
-    <!-- Red Cinematic Glow -->
     <div class="intro-light"></div>
 
-    <!-- Logo -->
     <div class="intro-logo">
-        <h2>KRISHNA HONDA</h2>
-        <p>RIDE BEYOND LIMITS</p>
+      <h2>KRISHNA HONDA</h2>
+      <p>RIDE BEYOND LIMITS</p>
     </div>
 
-    <!-- Progress Bar -->
     <div class="intro-progress">
-        <div class="progress-bar"></div>
+      <div class="progress-bar"></div>
     </div>
 
-</section>
+  </section>
 
   <!-- ================= NAVBAR ================= -->
 
@@ -60,25 +53,24 @@
     </div>
 
     <nav>
-
       <a href="#">Home</a>
+      <a href="#why-honda">About</a>
       <a href="#">Explore Bikes</a>
       <a href="#">Offers</a>
       <a href="#">Service</a>
       <a href="#">EMI</a>
       <a href="#">Contact</a>
-
     </nav>
 
-    <button class="nav-btn">
-      Test Ride
-    </button>
+    <button class="nav-btn">Test Ride</button>
 
   </header>
 
-  <!-- ================= HERO ================= -->
+  <!-- ================= MAIN ================= -->
 
   <main>
+
+    <!-- ================= HERO ================= -->
 
     <section class="hero">
 
@@ -96,6 +88,7 @@
 
         <p class="hero-description">
           Precision engineered. MotoGP inspired. Designed for riders who refuse compromise.
+          Welcome to Krishna Honda — Bhopal's trusted Honda dealership.
         </p>
 
         <div class="hero-buttons">
@@ -113,14 +106,12 @@
       </div>
 
       <div class="hero-bike">
-
         <img src="images/fireblade.png" alt="Honda Fireblade">
-
       </div>
 
     </section>
 
-    <!-- PERFORMANCE STATS -->
+    <!-- ================= PERFORMANCE STATS ================= -->
 
     <section class="stats">
 
@@ -146,120 +137,122 @@
 
     </section>
 
-  </main>
+    <!-- =========================================
+         WHY KRISHNA HONDA
+    ========================================= -->
 
-  <script src="js/app.js"></script>
+    <section class="why-honda" id="why-honda">
 
-</body>
-</html>
-
-<!-- =========================================
-     WHY KRISHNA HONDA
-========================================= -->
-
-<section class="why-honda" id="why-honda">
-
-    <div class="section-heading">
+      <div class="section-heading">
 
         <p class="section-subtitle">WHY CHOOSE KRISHNA HONDA</p>
 
         <h2>Trusted Honda Dealership in Bhopal</h2>
 
         <p class="section-description">
-            Experience genuine Honda motorcycles, certified service,
-            easy finance, and customer-first support under one roof.
+          Experience genuine Honda motorcycles, certified service,
+          easy finance, and customer-first support under one roof.
         </p>
 
-    </div>
+      </div>
 
-    <div class="features-grid">
-
-        <div class="feature-card reveal">
-
-            <div class="feature-icon">
-                <i class="ri-motorbike-fill"></i>
-            </div>
-
-            <h3>100% Genuine Honda Bikes</h3>
-
-            <p>
-                Explore Honda's complete lineup of motorcycles and scooters
-                with genuine warranty and authentic accessories.
-            </p>
-
-        </div>
+      <div class="features-grid">
 
         <div class="feature-card reveal">
 
-            <div class="feature-icon">
-                <i class="ri-tools-fill"></i>
-            </div>
+          <div class="feature-icon">
+            <i class="ri-motorbike-fill"></i>
+          </div>
 
-            <h3>Authorized Honda Service</h3>
+          <h3>100% Genuine Honda Bikes</h3>
 
-            <p>
-                Factory-trained technicians, genuine spare parts,
-                and modern diagnostic equipment ensure reliable service.
-            </p>
+          <p>
+            Explore Honda's complete lineup of motorcycles and scooters
+            with genuine warranty and authentic accessories.
+          </p>
 
         </div>
 
         <div class="feature-card reveal">
 
-            <div class="feature-icon">
-                <i class="ri-bank-card-fill"></i>
-            </div>
+          <div class="feature-icon">
+            <i class="ri-tools-fill"></i>
+          </div>
 
-            <h3>Easy EMI & Finance</h3>
+          <h3>Authorized Honda Service</h3>
 
-            <p>
-                Flexible finance plans, low-interest EMI options,
-                and hassle-free documentation for every customer.
-            </p>
+          <p>
+            Factory-trained technicians, genuine spare parts,
+            and modern diagnostic equipment ensure reliable service.
+          </p>
 
         </div>
 
         <div class="feature-card reveal">
 
-            <div class="feature-icon">
-                <i class="ri-shield-check-fill"></i>
-            </div>
+          <div class="feature-icon">
+            <i class="ri-bank-card-fill"></i>
+          </div>
 
-            <h3>Trusted Customer Experience</h3>
+          <h3>Easy EMI & Finance</h3>
 
-            <p>
-                Transparent pricing, exchange offers,
-                doorstep assistance, and dedicated customer support.
-            </p>
+          <p>
+            Flexible finance plans, low-interest EMI options,
+            and hassle-free documentation for every customer.
+          </p>
 
         </div>
 
-    </div>
+        <div class="feature-card reveal">
 
-    <!-- Dealership Statistics -->
+          <div class="feature-icon">
+            <i class="ri-shield-check-fill"></i>
+          </div>
 
-    <div class="dealer-stats">
+          <h3>Trusted Customer Experience</h3>
+
+          <p>
+            Transparent pricing, exchange offers,
+            doorstep assistance, and dedicated customer support.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- ================= DEALERSHIP STATS ================= -->
+
+      <div class="dealer-stats">
 
         <div class="dealer-card reveal">
-            <h2>3+</h2>
-            <p>Years of Trust</p>
+          <h2>3+</h2>
+          <p>Years of Trust</p>
         </div>
 
         <div class="dealer-card reveal">
-            <h2>500+</h2>
-            <p>Happy Customers</p>
+          <h2>500+</h2>
+          <p>Happy Customers</p>
         </div>
 
         <div class="dealer-card reveal">
-            <h2>300+</h2>
-            <p>Monthly Service Visits</p>
+          <h2>300+</h2>
+          <p>Monthly Service Visits</p>
         </div>
 
         <div class="dealer-card reveal">
-            <h2>100%</h2>
-            <p>Genuine Honda Parts</p>
+          <h2>100%</h2>
+          <p>Genuine Honda Parts</p>
         </div>
 
-    </div>
+      </div>
 
-</section>
+    </section>
+
+  </main>
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>
