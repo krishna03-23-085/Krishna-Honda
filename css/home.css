@@ -498,3 +498,110 @@ nav a:hover::after{
     color:var(--red);
     font-size:2rem;
 }
+
+/* =========================================
+   LATEST OFFERS
+========================================= */
+
+.offers{
+    padding:120px 8%;
+    background:linear-gradient(180deg,#050505,#0d0000);
+}
+
+.offer-banner{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    padding:45px;
+    border-radius:30px;
+    background:linear-gradient(135deg,#D6001C,#2b0008);
+    margin-bottom:60px;
+    align-items:center;
+}
+
+.offer-tag{
+    display:inline-block;
+    background:white;
+    color:#D6001C;
+    padding:8px 18px;
+    border-radius:30px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.offer-content h2{
+    font-size:3rem;
+    margin-bottom:20px;
+    color:white;
+}
+
+.offer-content p{
+    color:#eee;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.offer-timer{
+    text-align:center;
+}
+
+.countdown{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.countdown div{
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:20px;
+}
+
+.countdown span{
+    font-size:2rem;
+    color:white;
+    font-weight:700;
+}
+
+.countdown p{
+    color:#ddd;
+    margin-top:5px;
+}
+
+.offers-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.offer-card{
+    background:#101010;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    padding:30px;
+    transition:.35s;
+}
+
+.offer-card:hover{
+    transform:translateY(-8px);
+    border-color:#D6001C;
+    box-shadow:0 0 25px rgba(214,0,28,.25);
+}
+
+.offer-card h3{
+    color:white;
+    margin:15px 0;
+}
+
+.offer-card p{
+    color:#bdbdbd;
+    line-height:1.6;
+}
+
+.offer-type{
+    color:#D6001C;
+    font-size:.8rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    font-weight:600;
+}

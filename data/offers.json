@@ -1,0 +1,26 @@
+[
+  {
+    "title": "₹5,000 Cashback on Activa 6G",
+    "vehicle": "Honda Activa 6G",
+    "type": "Cashback",
+    "description": "Instant cashback on selected variants during the festival season."
+  },
+  {
+    "title": "Exchange Bonus up to ₹8,000",
+    "vehicle": "All Honda Scooters",
+    "type": "Exchange",
+    "description": "Exchange your old scooter and receive an additional exchange bonus."
+  },
+  {
+    "title": "EMI Starts at ₹1,999/month",
+    "vehicle": "SP125 • Shine • Unicorn",
+    "type": "Finance",
+    "description": "Low down payment and flexible finance options through partner banks."
+  },
+  {
+    "title": "Free First Service Kit",
+    "vehicle": "Hornet 2.0 & SP160",
+    "type": "Service",
+    "description": "Complimentary genuine Honda service kit for new customers."
+  }
+]
