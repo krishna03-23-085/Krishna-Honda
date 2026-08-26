@@ -408,18 +408,109 @@
 
   </section>
 
-  <!-- ================= SERVICE PLACEHOLDER ================= -->
+  <!-- =========================================
+     AUTHORIZED HONDA SERVICE BOOKING
+========================================= -->
 
-  <section id="service" class="placeholder-section">
+<section class="service-section" id="service">
 
-    <div class="section-heading">
-      <h2>Honda Service Center</h2>
-      <p class="section-description">
-        Authorized Honda servicing, genuine spare parts, pickup & drop, service booking — coming in Phase 6.
-      </p>
-    </div>
+  <div class="section-heading">
 
-  </section>
+    <p class="section-subtitle">AUTHORIZED HONDA SERVICE</p>
+
+    <h2>Book Your Service Appointment</h2>
+
+    <p class="section-description">
+      Schedule servicing for your Honda motorcycle or scooter at Krishna Honda, Bhopal.
+      Genuine spare parts, trained technicians, pickup & drop available.
+    </p>
+
+  </div>
+
+  <div class="service-wrapper">
+
+    <form id="serviceForm">
+
+      <div class="input-group">
+        <label>Owner Name</label>
+        <input type="text" id="ownerName" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" id="servicePhone" placeholder="+91 9876543210" required>
+      </div>
+
+      <div class="input-group">
+        <label>Select Honda Vehicle</label>
+        <select id="serviceVehicle" required>
+          <option value="">Choose Your Honda Vehicle</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Vehicle Registration Number</label>
+        <input type="text" id="registration" placeholder="MP04 AB 1234" required>
+      </div>
+
+      <div class="input-group">
+        <label>Service Type</label>
+        <select id="serviceType" required>
+          <option>Free Service</option>
+          <option>Paid Service</option>
+          <option>General Checkup</option>
+          <option>Insurance Claim</option>
+          <option>Accidental Repair</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Preferred Date</label>
+        <input type="date" id="serviceDate" required>
+      </div>
+
+      <div class="input-group">
+        <label>Preferred Time</label>
+        <select id="serviceTime" required>
+          <option>09:30 AM</option>
+          <option>11:00 AM</option>
+          <option>01:00 PM</option>
+          <option>03:30 PM</option>
+          <option>05:30 PM</option>
+        </select>
+      </div>
+
+      <div class="pickup-box">
+
+        <label class="pickup-label">
+
+          <input type="checkbox" id="pickup">
+
+          <span>Request Pickup & Drop Service</span>
+
+        </label>
+
+      </div>
+
+      <div class="input-group">
+        <label>Describe the Issue</label>
+
+        <textarea
+          id="serviceNotes"
+          rows="4"
+          placeholder="Engine noise, brake issue, oil change, tyre replacement..."
+        ></textarea>
+      </div>
+
+      <button class="service-submit" type="submit">
+        Book Service Appointment
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
 
   <!-- ================= EMI PLACEHOLDER ================= -->
 
