@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "category": "Scooter",
+    "name": "Honda Activa 6G",
+    "price": 79651,
+    "engine": "109.51cc",
+    "mileage": "59 km/l",
+    "topSpeed": "85 km/h",
+    "badge": "Best Seller",
+    "image": "images/bikes/activa6g.png"
+  },
+  {
+    "id": 2,
+    "category": "Scooter",
+    "name": "Honda Activa 125",
+    "price": 95000,
+    "engine": "123.92cc",
+    "mileage": "55 km/l",
+    "topSpeed": "90 km/h",
+    "badge": "Smart Key",
+    "image": "images/bikes/activa125.png"
+  },
+  {
+    "id": 3,
+    "category": "Scooter",
+    "name": "Honda Dio",
+    "price": 75629,
+    "engine": "109.51cc",
+    "mileage": "58 km/l",
+    "topSpeed": "83 km/h",
+    "badge": "Youth Choice",
+    "image": "images/bikes/dio.png"
+  },
+  {
+    "id": 4,
+    "category": "Scooter",
+    "name": "Honda Dio 125",
+    "price": 91851,
+    "engine": "123.92cc",
+    "mileage": "52 km/l",
+    "topSpeed": "95 km/h",
+    "badge": "125cc Scooter",
+    "image": "images/bikes/dio125.png"
+  },
+  {
+    "id": 5,
+    "category": "EV",
+    "name": "Honda Activa e:",
+    "price": 117000,
+    "engine": "Electric",
+    "mileage": "102 km Range",
+    "topSpeed": "80 km/h",
+    "badge": "Electric",
+    "image": "images/bikes/activa-e.png"
+  },
+  {
+    "id": 6,
+    "category": "EV",
+    "name": "Honda QC1",
+    "price": 90000,
+    "engine": "Electric",
+    "mileage": "80 km Range",
+    "topSpeed": "50 km/h",
+    "badge": "Affordable EV",
+    "image": "images/bikes/qc1.png"
+  },
+  {
+    "id": 7,
+    "category": "Commuter",
+    "name": "Honda Shine 100",
+    "price": 66900,
+    "engine": "98.98cc",
+    "mileage": "65 km/l",
+    "topSpeed": "85 km/h",
+    "badge": "Budget Ride",
+    "image": "images/bikes/shine100.png"
+  },
+  {
+    "id": 8,
+    "category": "Commuter",
+    "name": "Honda Shine 125",
+    "price": 85900,
+    "engine": "123.94cc",
+    "mileage": "64 km/l",
+    "topSpeed": "100 km/h",
+    "badge": "Best 125cc",
+    "image": "images/bikes/shine125.png"
+  },
+  {
+    "id": 9,
+    "category": "Commuter",
+    "name": "Honda SP125",
+    "price": 89900,
+    "engine": "123.94cc",
+    "mileage": "63 km/l",
+    "topSpeed": "105 km/h",
+    "badge": "Sporty Commuter",
+    "image": "images/bikes/sp125.png"
+  },
+  {
+    "id": 10,
+    "category": "Commuter",
+    "name": "Honda Livo",
+    "price": 81000,
+    "engine": "109.51cc",
+    "mileage": "60 km/l",
+    "topSpeed": "95 km/h",
+    "badge": "Daily Ride",
+    "image": "images/bikes/livo.png"
+  },
+  {
+    "id": 11,
+    "category": "Commuter",
+    "name": "Honda Unicorn",
+    "price": 114000,
+    "engine": "162.71cc",
+    "mileage": "60 km/l",
+    "topSpeed": "106 km/h",
+    "badge": "Reliable Choice",
+    "image": "images/bikes/unicorn.png"
+  },
+  {
+    "id": 12,
+    "category": "Commuter",
+    "name": "Honda SP160",
+    "price": 119000,
+    "engine": "162.71cc",
+    "mileage": "55 km/l",
+    "topSpeed": "110 km/h",
+    "badge": "Premium Commuter",
+    "image": "images/bikes/sp160.png"
+  },
+  {
+    "id": 13,
+    "category": "Sports",
+    "name": "Honda Hornet 2.0",
+    "price": 158000,
+    "engine": "184.4cc",
+    "mileage": "45 km/l",
+    "topSpeed": "130 km/h",
+    "badge": "Street Fighter",
+    "image": "images/bikes/hornet2.png"
+  },
+  {
+    "id": 14,
+    "category": "Sports",
+    "name": "Honda CB125 Hornet",
+    "price": 112000,
+    "engine": "123.94cc",
+    "mileage": "55 km/l",
+    "topSpeed": "115 km/h",
+    "badge": "New Launch",
+    "image": "images/bikes/cb125hornet.png"
+  },
+  {
+    "id": 15,
+    "category": "BigWing",
+    "name": "Honda CB350",
+    "price": 200000,
+    "engine": "348.36cc",
+    "mileage": "35 km/l",
+    "topSpeed": "135 km/h",
+    "badge": "Classic Roadster",
+    "image": "images/bikes/cb350.png"
+  },
+  {
+    "id": 16,
+    "category": "BigWing",
+    "name": "Honda Hness CB350",
+    "price": 197000,
+    "engine": "348.36cc",
+    "mileage": "35 km/l",
+    "topSpeed": "135 km/h",
+    "badge": "BigWing Exclusive",
+    "image": "images/bikes/hness350.png"
+  },
+  {
+    "id": 17,
+    "category": "BigWing",
+    "name": "Honda CB350RS",
+    "price": 202000,
+    "engine": "348.36cc",
+    "mileage": "35 km/l",
+    "topSpeed": "140 km/h",
+    "badge": "Neo Sports Cafe",
+    "image": "images/bikes/cb350rs.png"
+  },
+  {
+    "id": 18,
+    "category": "Superbike",
+    "name": "Honda CBR1000RR-R Fireblade SP",
+    "price": 3990000,
+    "engine": "999cc Inline-4",
+    "mileage": "15 km/l",
+    "topSpeed": "299+ km/h",
+    "badge": "Flagship Superbike",
+    "image": "images/bikes/fireblade-sp.png"
+  }
+]
