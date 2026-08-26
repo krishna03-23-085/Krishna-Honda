@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
   <title>Krishna Honda | Ride Beyond Limits</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 
   <!-- Remix Icons -->
@@ -17,346 +18,446 @@
   <!-- CSS -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/forms.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
 
-  <!-- ================= CINEMATIC INTRO ================= -->
+<!-- ================= INTRO SCREEN ================= -->
 
-  <section id="intro-screen">
+<section id="intro-screen">
 
-    <button id="skipIntro">
-      SKIP INTRO <i class="ri-arrow-right-line"></i>
-    </button>
+  <button id="skipIntro">
+    SKIP INTRO <i class="ri-arrow-right-line"></i>
+  </button>
 
-    <div class="garage-door"></div>
-    <div class="intro-light"></div>
+  <div class="garage-door"></div>
+  <div class="intro-light"></div>
 
-    <div class="intro-logo">
-      <h2>KRISHNA HONDA</h2>
-      <p>RIDE BEYOND LIMITS</p>
+  <div class="intro-logo">
+    <h2>KRISHNA HONDA</h2>
+    <p>RIDE BEYOND LIMITS</p>
+  </div>
+
+  <div class="intro-progress">
+    <div class="progress-bar"></div>
+  </div>
+
+</section>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+  <div class="logo">
+    KRISHNA <span>HONDA</span>
+  </div>
+
+  <nav>
+
+    <a href="#hero">Home</a>
+    <a href="#bikes">Explore Bikes</a>
+    <a href="#offers">Offers</a>
+    <a href="#service">Service</a>
+    <a href="#emi">EMI</a>
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+  <button class="nav-btn">
+    Test Ride
+  </button>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero" id="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <p class="sub-title">
+        OFFICIAL DEALERSHIP EXPERIENCE
+      </p>
+
+      <h1>
+        CBR1000RR-R
+        <span>FIREBLADE</span>
+      </h1>
+
+      <p class="hero-description">
+        Precision engineered. MotoGP inspired. Designed for riders who refuse compromise.
+        Welcome to Krishna Honda — Bhopal's trusted Honda dealership.
+      </p>
+
+      <div class="hero-buttons">
+
+        <button class="primary-btn">
+          Explore Bikes
+        </button>
+
+        <button class="secondary-btn">
+          Book Test Ride
+        </button>
+
+      </div>
+
     </div>
 
-    <div class="intro-progress">
-      <div class="progress-bar"></div>
+    <div class="hero-bike">
+      <img src="images/fireblade.png" alt="Honda Fireblade">
     </div>
 
   </section>
 
-  <!-- ================= NAVBAR ================= -->
+  <!-- ================= PERFORMANCE STATS ================= -->
 
-  <header class="navbar">
+  <section class="stats">
 
-    <div class="logo">
-      KRISHNA <span>HONDA</span>
+    <div class="card">
+      <h2>214</h2>
+      <p>Horsepower</p>
     </div>
 
-    <nav>
-      <a href="#">Home</a>
-      <a href="#why-honda">About</a>
-      <a href="#">Explore Bikes</a>
-      <a href="#">Offers</a>
-      <a href="#">Service</a>
-      <a href="#">EMI</a>
-      <a href="#">Contact</a>
-    </nav>
+    <div class="card">
+      <h2>999cc</h2>
+      <p>Engine</p>
+    </div>
 
-    <button class="nav-btn">Test Ride</button>
+    <div class="card">
+      <h2>299 km/h</h2>
+      <p>Top Speed</p>
+    </div>
 
-  </header>
+    <div class="card">
+      <h2>3.0 sec</h2>
+      <p>0–100 km/h</p>
+    </div>
 
-  <!-- ================= MAIN ================= -->
+  </section>
 
-  <main>
+  <!-- ================= WHY KRISHNA HONDA ================= -->
 
-    <!-- ================= HERO ================= -->
-
-    <section class="hero">
-
-      <div class="overlay"></div>
-
-      <div class="hero-content">
-
-        <p class="sub-title">
-          OFFICIAL DEALERSHIP EXPERIENCE
-        </p>
-
-        <h1>
-          CBR1000RR-R <span>FIREBLADE</span>
-        </h1>
-
-        <p class="hero-description">
-          Precision engineered. MotoGP inspired. Designed for riders who refuse compromise.
-          Welcome to Krishna Honda — Bhopal's trusted Honda dealership.
-        </p>
-
-        <div class="hero-buttons">
-
-          <button class="primary-btn">
-            Explore Bikes
-          </button>
-
-          <button class="secondary-btn">
-            Book Test Ride
-          </button>
-
-        </div>
-
-      </div>
-
-      <div class="hero-bike">
-        <img src="images/fireblade.png" alt="Honda Fireblade">
-      </div>
-
-    </section>
-
-    <!-- ================= PERFORMANCE STATS ================= -->
-
-    <section class="stats">
-
-      <div class="card">
-        <h2>214</h2>
-        <p>Horsepower</p>
-      </div>
-
-      <div class="card">
-        <h2>999cc</h2>
-        <p>Engine</p>
-      </div>
-
-      <div class="card">
-        <h2>299 km/h</h2>
-        <p>Top Speed</p>
-      </div>
-
-      <div class="card">
-        <h2>3.0 sec</h2>
-        <p>0–100 km/h</p>
-      </div>
-
-    </section>
-
-    <!-- =========================================
-         WHY KRISHNA HONDA
-    ========================================= -->
-
-    <section class="why-honda" id="why-honda">
-
-      <div class="section-heading">
-
-        <p class="section-subtitle">WHY CHOOSE KRISHNA HONDA</p>
-
-        <h2>Trusted Honda Dealership in Bhopal</h2>
-
-        <p class="section-description">
-          Experience genuine Honda motorcycles, certified service,
-          easy finance, and customer-first support under one roof.
-        </p>
-
-      </div>
-
-      <div class="features-grid">
-
-        <div class="feature-card reveal">
-
-          <div class="feature-icon">
-            <i class="ri-motorbike-fill"></i>
-          </div>
-
-          <h3>100% Genuine Honda Bikes</h3>
-
-          <p>
-            Explore Honda's complete lineup of motorcycles and scooters
-            with genuine warranty and authentic accessories.
-          </p>
-
-        </div>
-
-        <div class="feature-card reveal">
-
-          <div class="feature-icon">
-            <i class="ri-tools-fill"></i>
-          </div>
-
-          <h3>Authorized Honda Service</h3>
-
-          <p>
-            Factory-trained technicians, genuine spare parts,
-            and modern diagnostic equipment ensure reliable service.
-          </p>
-
-        </div>
-
-        <div class="feature-card reveal">
-
-          <div class="feature-icon">
-            <i class="ri-bank-card-fill"></i>
-          </div>
-
-          <h3>Easy EMI & Finance</h3>
-
-          <p>
-            Flexible finance plans, low-interest EMI options,
-            and hassle-free documentation for every customer.
-          </p>
-
-        </div>
-
-        <div class="feature-card reveal">
-
-          <div class="feature-icon">
-            <i class="ri-shield-check-fill"></i>
-          </div>
-
-          <h3>Trusted Customer Experience</h3>
-
-          <p>
-            Transparent pricing, exchange offers,
-            doorstep assistance, and dedicated customer support.
-          </p>
-
-        </div>
-
-      </div>
-
-      <!-- =========================================
-     FEATURED HONDA BIKES
-========================================= -->
-
-<section class="featured-bikes" id="bikes">
+  <section class="why-honda" id="why-honda">
 
     <div class="section-heading">
 
-        <p class="section-subtitle">OUR HONDA LINEUP</p>
+      <p class="section-subtitle">WHY CHOOSE KRISHNA HONDA</p>
 
-        <h2>Featured Honda Bikes & Scooters</h2>
+      <h2>Trusted Honda Dealership in Bhopal</h2>
 
-        <p class="section-description">
-            Discover the complete Honda range available at Krishna Honda, Bhopal.
-        </p>
+      <p class="section-description">
+        Experience genuine Honda motorcycles, certified service,
+        easy finance, and customer-first support under one roof.
+      </p>
 
     </div>
 
-    <!-- =========================================
-     LATEST OFFERS & FESTIVAL DEALS
-========================================= -->
+    <div class="features-grid">
 
-<section class="offers" id="offers">
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <i class="ri-motorbike-fill"></i>
+        </div>
+
+        <h3>100% Genuine Honda Bikes</h3>
+
+        <p>
+          Explore Honda's complete lineup of motorcycles and scooters
+          with genuine warranty and authentic accessories.
+        </p>
+      </div>
+
+      <div class="feature-card reveal">
+
+        <div class="feature-icon">
+          <i class="ri-tools-fill"></i>
+        </div>
+
+        <h3>Authorized Honda Service</h3>
+
+        <p>
+          Factory-trained technicians, genuine spare parts,
+          and modern diagnostic equipment ensure reliable service.
+        </p>
+
+      </div>
+
+      <div class="feature-card reveal">
+
+        <div class="feature-icon">
+          <i class="ri-bank-card-fill"></i>
+        </div>
+
+        <h3>Easy EMI & Finance</h3>
+
+        <p>
+          Flexible finance plans, low-interest EMI options,
+          and hassle-free documentation for every customer.
+        </p>
+
+      </div>
+
+      <div class="feature-card reveal">
+
+        <div class="feature-icon">
+          <i class="ri-shield-check-fill"></i>
+        </div>
+
+        <h3>Trusted Customer Experience</h3>
+
+        <p>
+          Transparent pricing, exchange offers,
+          doorstep assistance, and dedicated customer support.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="dealer-stats">
+
+      <div class="dealer-card reveal">
+        <h2>3+</h2>
+        <p>Years of Trust</p>
+      </div>
+
+      <div class="dealer-card reveal">
+        <h2>1000+</h2>
+        <p>Happy Customers</p>
+      </div>
+
+      <div class="dealer-card reveal">
+        <h2>300+</h2>
+        <p>Monthly Service Visits</p>
+      </div>
+
+      <div class="dealer-card reveal">
+        <h2>100%</h2>
+        <p>Genuine Honda Parts</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FEATURED BIKES ================= -->
+
+  <section class="featured-bikes" id="bikes">
 
     <div class="section-heading">
 
-        <p class="section-subtitle">LIMITED TIME OFFERS</p>
+      <p class="section-subtitle">OUR HONDA LINEUP</p>
 
-        <h2>Exclusive Deals at Krishna Honda</h2>
+      <h2>Featured Honda Bikes & Scooters</h2>
 
-        <p class="section-description">
-            Grab exciting cashback, exchange bonuses, EMI offers and festive discounts
-            on your favourite Honda bikes and scooters.
-        </p>
-
-    </div>
-
-    <!-- Hero Offer Banner -->
-
-    <div class="offer-banner">
-
-        <div class="offer-content">
-
-            <span class="offer-tag">🔥 Independence Fest Offer</span>
-
-            <h2>Save up to ₹8,000</h2>
-
-            <p>
-                Cashback + Exchange Bonus + Easy EMI available on selected Honda models.
-            </p>
-
-            <button class="primary-btn">Claim Offer</button>
-
-        </div>
-
-        <div class="offer-timer">
-
-            <h3>Offer Ends In</h3>
-
-            <div class="countdown">
-
-                <div><span id="days">00</span><p>Days</p></div>
-                <div><span id="hours">00</span><p>Hours</p></div>
-                <div><span id="minutes">00</span><p>Minutes</p></div>
-                <div><span id="seconds">00</span><p>Seconds</p></div>
-
-            </div>
-
-        </div>
+      <p class="section-description">
+        Discover the complete Honda range available at Krishna Honda, Bhopal.
+      </p>
 
     </div>
-
-    <!-- Dynamic Offer Cards -->
-
-    <div class="offers-grid" id="offers-grid"></div>
-
-</section>
-
-    <!-- Filter Buttons -->
 
     <div class="bike-filter">
 
-        <button class="filter-btn active" data-category="All">All</button>
-
-        <button class="filter-btn" data-category="Scooter">Scooters</button>
-
-        <button class="filter-btn" data-category="Commuter">Motorcycles</button>
-
-        <button class="filter-btn" data-category="Sports">Sports</button>
-
-        <button class="filter-btn" data-category="EV">Electric</button>
-
-        <button class="filter-btn" data-category="BigWing">BigWing</button>
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Scooter">Scooters</button>
+      <button class="filter-btn" data-category="Commuter">Motorcycles</button>
+      <button class="filter-btn" data-category="Sports">Sports</button>
+      <button class="filter-btn" data-category="EV">Electric</button>
+      <button class="filter-btn" data-category="BigWing">BigWing</button>
 
     </div>
 
-    <!-- Dynamic Cards -->
-
     <div id="bike-container" class="bike-grid"></div>
 
-</section>
+  </section>
 
-      <!-- ================= DEALERSHIP STATS ================= -->
+  <!-- ================= OFFERS ================= -->
 
-      <div class="dealer-stats">
+  <section class="offers" id="offers">
 
-        <div class="dealer-card reveal">
-          <h2>3+</h2>
-          <p>Years of Trust</p>
-        </div>
+    <div class="section-heading">
 
-        <div class="dealer-card reveal">
-          <h2>1000+</h2>
-          <p>Happy Customers</p>
-        </div>
+      <p class="section-subtitle">LIMITED TIME OFFERS</p>
 
-        <div class="dealer-card reveal">
-          <h2>300+</h2>
-          <p>Monthly Service Visits</p>
-        </div>
+      <h2>Exclusive Deals at Krishna Honda</h2>
 
-        <div class="dealer-card reveal">
-          <h2>100%</h2>
-          <p>Genuine Honda Parts</p>
+      <p class="section-description">
+        Grab exciting cashback, exchange bonuses, EMI offers and festive discounts.
+      </p>
+
+    </div>
+
+    <div class="offer-banner">
+
+      <div class="offer-content">
+
+        <span class="offer-tag">
+          🔥 Independence Fest Offer
+        </span>
+
+        <h2>Save up to ₹8,000</h2>
+
+        <p>
+          Cashback + Exchange Bonus + Easy EMI available on selected Honda models.
+        </p>
+
+        <button class="primary-btn">
+          Claim Offer
+        </button>
+
+      </div>
+
+      <div class="offer-timer">
+
+        <h3>Offer Ends In</h3>
+
+        <div class="countdown">
+
+          <div><span id="days">00</span><p>Days</p></div>
+          <div><span id="hours">00</span><p>Hours</p></div>
+          <div><span id="minutes">00</span><p>Minutes</p></div>
+          <div><span id="seconds">00</span><p>Seconds</p></div>
+
         </div>
 
       </div>
 
-    </section>
+    </div>
 
-  </main>
+    <div id="offers-grid" class="offers-grid"></div>
 
-  <!-- ================= JAVASCRIPT ================= -->
+  </section>
+
+  <!-- ================= TEST RIDE ================= -->
+
+  <section class="test-ride" id="test-ride">
+
+    <div class="section-heading">
+
+      <p class="section-subtitle">BOOK A TEST RIDE</p>
+
+      <h2>Experience Honda Before You Buy</h2>
+
+      <p class="section-description">
+        Schedule your free test ride at Krishna Honda, Bhopal.
+      </p>
+
+    </div>
+
+    <div class="booking-wrapper">
+
+      <form id="bookingForm">
+
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" id="name" required>
+        </div>
+
+        <div class="input-group">
+          <label>Phone Number</label>
+          <input type="tel" id="phone" required>
+        </div>
+
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+
+        <div class="input-group">
+          <label>Select Vehicle</label>
+
+          <select id="vehicleSelect" required>
+            <option value="">Choose Honda Vehicle</option>
+          </select>
+
+        </div>
+
+        <div class="input-group">
+          <label>Preferred Date</label>
+          <input type="date" id="rideDate" required>
+        </div>
+
+        <div class="input-group">
+          <label>Preferred Time</label>
+
+          <select id="rideTime" required>
+            <option>09:30 AM</option>
+            <option>11:00 AM</option>
+            <option>01:00 PM</option>
+            <option>03:30 PM</option>
+            <option>05:30 PM</option>
+          </select>
+
+        </div>
+
+        <button class="ride-submit" type="submit">
+          Book Test Ride
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SERVICE PLACEHOLDER ================= -->
+
+  <section id="service" class="placeholder-section">
+
+    <div class="section-heading">
+      <h2>Honda Service Center</h2>
+      <p class="section-description">
+        Authorized Honda servicing, genuine spare parts, pickup & drop, service booking — coming in Phase 6.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ================= EMI PLACEHOLDER ================= -->
+
+  <section id="emi" class="placeholder-section">
+
+    <div class="section-heading">
+      <h2>Honda EMI Calculator</h2>
+      <p class="section-description">
+        Calculate EMI, down payment and finance options — coming in Phase 7.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT PLACEHOLDER ================= -->
+
+  <section id="contact" class="placeholder-section">
+
+    <div class="section-heading">
+
+      <h2>Contact Krishna Honda</h2>
+
+      <p class="section-description">
+        Bhopal, Madhya Pradesh • Sales • Service • Test Ride • Finance Assistance
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- ================= JAVASCRIPT ================= -->
 
 <script src="js/app.js"></script>
 <script src="js/bikes.js"></script>
 <script src="js/ui.js"></script>
+<script src="js/booking.js"></script>
 
 </body>
 </html>

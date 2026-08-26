@@ -185,16 +185,5 @@
     "topSpeed": "140 km/h",
     "badge": "Neo Sports Cafe",
     "image": "images/bikes/cb350rs.png"
-  },
-  {
-    "id": 18,
-    "category": "Superbike",
-    "name": "Honda CBR1000RR-R Fireblade SP",
-    "price": 3990000,
-    "engine": "999cc Inline-4",
-    "mileage": "15 km/l",
-    "topSpeed": "299+ km/h",
-    "badge": "Flagship Superbike",
-    "image": "images/bikes/fireblade-sp.png"
   }
 ]
