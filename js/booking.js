@@ -108,3 +108,156 @@ Thank you for choosing Krishna Honda.`);
     serviceForm.reset();
   });
 }
+
+/* =========================================
+   BOOKING DASHBOARD
+========================================= */
+
+const rideHistory = document.getElementById("ride-history");
+const serviceHistory = document.getElementById("service-history");
+
+// Load dashboard
+function loadDashboard(){
+
+    loadRideHistory();
+    loadServiceHistory();
+
+}
+
+// ---------- TEST RIDE HISTORY ----------
+
+function loadRideHistory(){
+
+    if(!rideHistory) return;
+
+    const bookings =
+        JSON.parse(localStorage.getItem("krishnaHondaBookings")) || [];
+
+    rideHistory.innerHTML = "";
+
+    if(bookings.length === 0){
+
+        rideHistory.innerHTML =
+            '<p class="empty-booking">No Test Ride Bookings Yet.</p>';
+
+        return;
+    }
+
+    bookings.forEach((booking,index)=>{
+
+        rideHistory.innerHTML +=
+        `<div class="booking-card">
+
+            <h4>${booking.vehicle}</h4>
+
+            <p><strong>Name:</strong> ${booking.name}</p>
+
+            <p><strong>Date:</strong> ${booking.date}</p>
+
+            <p><strong>Time:</strong> ${booking.time}</p>
+
+            <span class="status">Scheduled</span>
+
+            <button
+                class="delete-booking"
+                onclick="deleteRideBooking(${index})">
+
+                Cancel Booking
+
+            </button>
+
+        </div>`;
+
+    });
+
+}
+
+// ---------- SERVICE HISTORY ----------
+
+function loadServiceHistory(){
+
+    if(!serviceHistory) return;
+
+    const history =
+        JSON.parse(localStorage.getItem("krishnaHondaService")) || [];
+
+    serviceHistory.innerHTML = "";
+
+    if(history.length === 0){
+
+        serviceHistory.innerHTML =
+            '<p class="empty-booking">No Service Appointments Yet.</p>';
+
+        return;
+    }
+
+    history.forEach((booking,index)=>{
+
+        serviceHistory.innerHTML +=
+        `<div class="booking-card">
+
+            <h4>${booking.vehicle}</h4>
+
+            <p><strong>Owner:</strong> ${booking.owner}</p>
+
+            <p><strong>Registration:</strong> ${booking.registration}</p>
+
+            <p><strong>Service:</strong> ${booking.service}</p>
+
+            <p><strong>Date:</strong> ${booking.date}</p>
+
+            <span class="status">Scheduled</span>
+
+            <button
+                class="delete-booking"
+                onclick="deleteServiceBooking(${index})">
+
+                Cancel Appointment
+
+            </button>
+
+        </div>`;
+
+    });
+
+}
+
+// ---------- DELETE FUNCTIONS ----------
+
+function deleteRideBooking(index){
+
+    const bookings =
+        JSON.parse(localStorage.getItem("krishnaHondaBookings")) || [];
+
+    bookings.splice(index,1);
+
+    localStorage.setItem(
+        "krishnaHondaBookings",
+        JSON.stringify(bookings)
+    );
+
+    loadRideHistory();
+
+}
+
+function deleteServiceBooking(index){
+
+    const history =
+        JSON.parse(localStorage.getItem("krishnaHondaService")) || [];
+
+    history.splice(index,1);
+
+    localStorage.setItem(
+        "krishnaHondaService",
+        JSON.stringify(history)
+    );
+
+    loadServiceHistory();
+
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+
+    setTimeout(loadDashboard,600);
+
+});
