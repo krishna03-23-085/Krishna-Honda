@@ -75,3 +75,21 @@ const countdown = () => {
 
 setInterval(countdown, 1000);
 countdown();
+
+/* =========================================
+   NAVBAR SCROLL EFFECT
+========================================= */
+
+const navbar = document.querySelector(".navbar");
+
+window.addEventListener(
+  "scroll",
+  () => {
+    if (window.scrollY > 60) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  },
+  { passive: true }
+);

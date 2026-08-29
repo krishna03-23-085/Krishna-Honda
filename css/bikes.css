@@ -1,0 +1,173 @@
+/* =========================================    FEATURED HONDA BIKES   ========================================= */
+
+.featured-bikes{
+    padding:120px 8%;
+    background:#000;
+}
+
+.bike-filter{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:50px 0;
+}
+
+.filter-btn{
+    padding:12px 24px;
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.15);
+    background:#111;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s ease;
+    font-weight:600;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+    background:#D6001C;
+    border-color:#D6001C;
+}
+
+.bike-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.bike-card{
+    position:relative;
+    background:#0d0d0d;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    overflow:hidden;
+    transition:.35s ease;
+}
+
+.bike-card:hover{
+    transform:translateY(-12px);
+    border-color:#D6001C;
+    box-shadow:0 20px 45px rgba(214,0,28,.25);
+}
+
+.bike-badge{
+    position:absolute;
+    top:18px;
+    left:18px;
+    background:#D6001C;
+    color:white;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:.75rem;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.bike-image{
+    height:240px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    background:linear-gradient(180deg,#161616,#080808);
+}
+
+.bike-image img{
+    width:100%;
+    max-height:180px;
+    object-fit:contain;
+    transition:.35s ease;
+}
+
+.bike-card:hover .bike-image img{
+    transform:scale(1.06);
+}
+
+.bike-info{
+    padding:28px;
+}
+
+.bike-info h3{
+    font-size:1.55rem;
+    color:white;
+    margin-bottom:12px;
+}
+
+.bike-info h4{
+    font-size:1.6rem;
+    color:#D6001C;
+    margin-bottom:20px;
+}
+
+.bike-specs{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
+    color:#bbb;
+    margin-bottom:25px;
+    font-size:.95rem;
+}
+
+.bike-specs span{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.bike-specs i{
+    color:#D6001C;
+}
+
+.bike-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.details-btn,
+.ride-btn{
+    flex:1;
+    padding:14px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s ease;
+    font-weight:600;
+}
+
+.details-btn{
+    background:transparent;
+    color:white;
+    border:1px solid #D6001C;
+}
+
+.details-btn:hover{
+    background:#D6001C;
+}
+
+.ride-btn{
+    background:#D6001C;
+    color:white;
+    border:none;
+}
+
+.ride-btn:hover{
+    background:#ff1836;
+}
+
+@media(max-width:768px){
+
+    .bike-grid{
+        grid-template-columns:1fr;
+    }
+
+    .bike-buttons{
+        flex-direction:column;
+    }
+
+    .bike-image{
+        height:200px;
+    }
+
+}

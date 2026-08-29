@@ -1,193 +1,215 @@
 /* =========================================
-   KRISHNA HONDA — Featured Bikes Module
+   KRISHNA HONDA — BIKES MODULE
 ========================================= */
 
-// DOM Elements
+// Global bike data
+window.bikes = [];
+
 const bikeContainer = document.getElementById("bike-container");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const vehicleSelect = document.getElementById("vehicleSelect");
 
-// Global Data
-let bikes = [];
 let currentCategory = "All";
 
 /* =========================================
-   LOAD BIKES FROM JSON
+   LOAD BIKE DATA
 ========================================= */
 
 async function loadBikes() {
-  try {
-    const response = await fetch("data/bikes.json");
 
-    if (!response.ok) {
-      throw new Error("Unable to fetch bikes.json");
+    try {
+
+        const response = await fetch("data/bikes.json");
+
+        if (!response.ok) throw new Error("bikes.json not found");
+
+        window.bikes = await response.json();
+
+        displayBikes(window.bikes);
+
+        populateVehicles();
+
+        if (typeof populateEMIVehicles === "function") {
+            populateEMIVehicles();
+        }
+
+        console.log("Honda Bikes Loaded:", window.bikes.length);
+
     }
 
-    bikes = await response.json();
+    catch (err) {
 
-    displayBikes(bikes);
-    populateVehicles();
+        console.error(err);
 
-    console.log(`✅ Loaded ${bikes.length} Honda vehicles.`);
-  } catch (error) {
-    console.error("❌ Error loading bikes:", error);
+        if (bikeContainer) {
+            bikeContainer.innerHTML =
+                "<p style='color:white'>Unable to load bikes.</p>";
+        }
 
-    if (bikeContainer) {
-      bikeContainer.innerHTML = `
-        <div class="load-error">
-          <h3>Unable to Load Bikes</h3>
-          <p>Please refresh the page or try again later.</p>
-        </div>
-      `;
     }
-  }
+
 }
 
 /* =========================================
-   DISPLAY BIKE CARDS
+   DISPLAY BIKES
 ========================================= */
 
-function displayBikes(list) {
-  if (!bikeContainer) return;
+function displayBikes(list){
 
-  bikeContainer.innerHTML = "";
+    if(!bikeContainer) return;
 
-  list.forEach((bike) => {
-    const card = document.createElement("div");
-    card.className = "bike-card reveal";
+    bikeContainer.innerHTML="";
 
-    card.innerHTML = `
-      <span class="bike-badge">${bike.badge}</span>
+    list.forEach((bike)=>{
 
-      <div class="bike-image">
-        <img
-          src="${bike.image}"
-          alt="${bike.name}"
-          loading="lazy"
-          onerror="this.src='images/bikes/placeholder-bike.png';"
-        >
-      </div>
+        const card=document.createElement("div");
 
-      <div class="bike-info">
+        card.className="bike-card reveal";
 
-        <p class="bike-category">${bike.category}</p>
+        card.innerHTML=`
 
-        <h3>${bike.name}</h3>
+        <span class="bike-badge">${bike.badge}</span>
 
-        <h4>₹${bike.price.toLocaleString("en-IN")}</h4>
-
-        <div class="bike-specs">
-
-          <span>
-            <i class="ri-settings-3-fill"></i>
-            ${bike.engine}
-          </span>
-
-          <span>
-            <i class="ri-speed-up-fill"></i>
-            ${bike.mileage}
-          </span>
-
+        <div class="bike-image">
+            <img src="${bike.image}" alt="${bike.name}" loading="lazy">
         </div>
 
-        <div class="bike-buttons">
+        <div class="bike-info">
 
-          <button class="details-btn" data-id="${bike.id}">
-            View Details
-          </button>
+            <p class="bike-category">${bike.category}</p>
 
-          <button class="ride-btn" data-name="${bike.name}">
-            Book Test Ride
-          </button>
+            <h3>${bike.name}</h3>
 
-        </div>
+            <h4>₹ ${bike.price.toLocaleString("en-IN")}</h4>
 
-      </div>
-    `;
+            <div class="bike-specs">
 
-    bikeContainer.appendChild(card);
-  });
+                <span>
+                    <i class="ri-settings-3-fill"></i>
+                    ${bike.engine}
+                </span>
 
-  attachRideButtons();
+                <span>
+                    <i class="ri-speed-up-fill"></i>
+                    ${bike.mileage}
+                </span>
+
+            </div>
+
+            <div class="bike-buttons">
+
+                <button class="details-btn">
+                    View Details
+                </button>
+
+                <button
+                    class="ride-btn"
+                    data-name="${bike.name}">
+                    Book Test Ride
+                </button>
+
+            </div>
+
+        </div>`;
+
+        bikeContainer.appendChild(card);
+
+    });
+
+    attachRideButtons();
+
 }
 
 /* =========================================
-   POPULATE TEST RIDE DROPDOWN
+   TEST RIDE VEHICLES
 ========================================= */
 
-function populateVehicles() {
-  if (!vehicleSelect) return;
+function populateVehicles(){
 
-  vehicleSelect.innerHTML =
-    `<option value="">Choose Honda Vehicle</option>`;
+    if(!vehicleSelect) return;
 
-  bikes.forEach((bike) => {
-    vehicleSelect.innerHTML += `
-      <option value="${bike.name}">
-        ${bike.name}
-      </option>
-    `;
-  });
+    vehicleSelect.innerHTML=
+        `<option value="">Choose Honda Vehicle</option>`;
+
+    window.bikes.forEach((bike)=>{
+
+        vehicleSelect.innerHTML += `
+        <option value="${bike.name}">
+            ${bike.name}
+        </option>`;
+
+    });
+
 }
 
 /* =========================================
-   CATEGORY FILTERS
+   FILTERS
 ========================================= */
 
-filterButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    // Active Button
-    filterButtons.forEach((btn) =>
-      btn.classList.remove("active")
-    );
+filterButtons.forEach((button)=>{
 
-    button.classList.add("active");
+    button.addEventListener("click",()=>{
 
-    currentCategory = button.dataset.category;
+        filterButtons.forEach((btn)=>
+            btn.classList.remove("active")
+        );
 
-    if (currentCategory === "All") {
-      displayBikes(bikes);
-    } else {
-      const filtered = bikes.filter(
-        (bike) => bike.category === currentCategory
-      );
+        button.classList.add("active");
 
-      displayBikes(filtered);
-    }
-  });
+        currentCategory=button.dataset.category;
+
+        if(currentCategory==="All"){
+
+            displayBikes(window.bikes);
+
+        }
+
+        else{
+
+            displayBikes(
+
+                window.bikes.filter(
+                    bike=>bike.category===currentCategory
+                )
+
+            );
+
+        }
+
+    });
+
 });
 
 /* =========================================
-   BOOK TEST RIDE BUTTON
+   BOOK TEST RIDE
 ========================================= */
 
-function attachRideButtons() {
-  const rideButtons = document.querySelectorAll(".ride-btn");
+function attachRideButtons(){
 
-  rideButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const bikeName = button.dataset.name;
+    document.querySelectorAll(".ride-btn").forEach((button)=>{
 
-      // Auto-select bike in Test Ride form
-      if (vehicleSelect) {
-        vehicleSelect.value = bikeName;
-      }
+        button.addEventListener("click",()=>{
 
-      // Smooth scroll to booking section
-      const bookingSection = document.getElementById("test-ride");
+            if(vehicleSelect){
 
-      if (bookingSection) {
-        bookingSection.scrollIntoView({
-          behavior: "smooth",
-          block: "start",
+                vehicleSelect.value=button.dataset.name;
+
+            }
+
+            document
+                .getElementById("test-ride")
+                ?.scrollIntoView({
+                    behavior:"smooth"
+                });
+
         });
-      }
+
     });
-  });
+
 }
 
 /* =========================================
-   START MODULE
+   START
 ========================================= */
 
 document.addEventListener("DOMContentLoaded", loadBikes);

@@ -38,3 +38,18 @@ button{
     transition:.35s;
 
 }
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+    text-rendering:optimizeLegibility;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+section{
+    scroll-margin-top:90px;
+}

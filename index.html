@@ -15,11 +15,13 @@
   <!-- Remix Icons -->
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/forms.css">
-  <link rel="stylesheet" href="css/responsive.css">
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/bikes.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/emi.css">
+<link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
@@ -75,73 +77,83 @@
 
 <main>
 
-  <!-- ================= HERO ================= -->
+<!-- ================= HERO ================= -->
 
-  <section class="hero" id="hero">
+<section class="hero" id="hero">
 
+    <!-- Background Overlay -->
     <div class="overlay"></div>
 
+    <!-- Left Content -->
     <div class="hero-content">
 
-      <p class="sub-title">
-        OFFICIAL DEALERSHIP EXPERIENCE
-      </p>
+        <p class="sub-title">
+            OFFICIAL DEALERSHIP EXPERIENCE
+        </p>
 
-      <h1>
-        CBR1000RR-R
-        <span>FIREBLADE</span>
-      </h1>
+        <h1 class="hero-title">
+            CBR1000RR-R
+            <span>FIREBLADE</span>
+        </h1>
 
-      <p class="hero-description">
-        Precision engineered. MotoGP inspired. Designed for riders who refuse compromise.
-        Welcome to Krishna Honda — Bhopal's trusted Honda dealership.
-      </p>
+        <p class="hero-description">
+            Precision engineered. MotoGP inspired. Designed for riders who refuse compromise.
+            Welcome to Krishna Honda — Bhopal's trusted Honda dealership.
+        </p>
 
-      <div class="hero-buttons">
+        <div class="hero-buttons">
 
-        <button class="primary-btn">
-          Explore Bikes
-        </button>
+            <button class="primary-btn">
+                Explore Bikes
+            </button>
 
-        <button class="secondary-btn">
-          Book Test Ride
-        </button>
+            <button class="secondary-btn">
+                Book Test Ride
+            </button>
 
-      </div>
+        </div>
 
     </div>
 
+    <!-- Right Bike Image -->
     <div class="hero-bike">
-      <img src="images/fireblade.png" alt="Honda Fireblade">
+
+        <img
+            src="images/fireblade.png"
+            alt="Honda CBR1000RR-R Fireblade"
+            loading="eager"
+            draggable="false"
+        >
+
     </div>
 
-  </section>
+</section>
 
-  <!-- ================= PERFORMANCE STATS ================= -->
+<!-- ================= PERFORMANCE STATS ================= -->
 
-  <section class="stats">
-
-    <div class="card">
-      <h2>214</h2>
-      <p>Horsepower</p>
-    </div>
+<section class="stats">
 
     <div class="card">
-      <h2>999cc</h2>
-      <p>Engine</p>
-    </div>
-
-    <div class="card">
-      <h2>299 km/h</h2>
-      <p>Top Speed</p>
+        <h2>214</h2>
+        <p>Horsepower</p>
     </div>
 
     <div class="card">
-      <h2>3.0 sec</h2>
-      <p>0–100 km/h</p>
+        <h2>999cc</h2>
+        <p>Engine</p>
     </div>
 
-  </section>
+    <div class="card">
+        <h2>299 km/h</h2>
+        <p>Top Speed</p>
+    </div>
+
+    <div class="card">
+        <h2>3.0 sec</h2>
+        <p>0–100 km/h</p>
+    </div>
+
+</section>
 
   <!-- ================= WHY KRISHNA HONDA ================= -->
 
@@ -554,18 +566,174 @@
 
 </section>
 
-  <!-- ================= EMI PLACEHOLDER ================= -->
+<!-- =========================================
+     EMI CALCULATOR
+========================================= -->
 
-  <section id="emi" class="placeholder-section">
+<section class="emi-section" id="emi">
 
-    <div class="section-heading">
-      <h2>Honda EMI Calculator</h2>
-      <p class="section-description">
-        Calculate EMI, down payment and finance options — coming in Phase 7.
+  <div class="section-heading">
+    <p class="section-subtitle">HONDA EASY FINANCE</p>
+
+    <h2>Calculate Your Monthly EMI</h2>
+
+    <p class="section-description">
+      Choose your Honda vehicle, adjust the down payment, interest rate and loan tenure,
+      and instantly calculate your monthly EMI.
+    </p>
+  </div>
+
+  <div class="emi-container">
+
+    <!-- LEFT CARD -->
+
+    <div class="emi-card">
+
+      <label for="emiVehicle">Select Honda Vehicle</label>
+
+      <select id="emiVehicle">
+        <option value="">Choose Honda Vehicle</option>
+      </select>
+
+      <label for="bikePrice">Ex-Showroom Price</label>
+
+      <input
+        type="text"
+        id="bikePrice"
+        placeholder="Select a Honda vehicle"
+        readonly
+      >
+
+      <!-- Down Payment -->
+
+      <label for="downPayment">Down Payment (₹)</label>
+
+      <input
+        type="range"
+        id="downPayment"
+        min="30000"
+        max="300000"
+        step="1000"
+        value="30000"
+      >
+
+      <p class="range-value">
+        ₹ <span id="downPaymentValue">30,000</span>
       </p>
+
+      <!-- Interest -->
+
+      <label for="interestRate">Interest Rate (%)</label>
+
+      <input
+        type="range"
+        id="interestRate"
+        min="6"
+        max="15"
+        step="0.1"
+        value="9.5"
+      >
+
+      <p class="range-value">
+        <span id="interestRateValue">9.5</span>%
+      </p>
+
+      <!-- Tenure -->
+
+      <label for="loanTenure">Loan Tenure (Months)</label>
+
+      <input
+        type="range"
+        id="loanTenure"
+        min="12"
+        max="60"
+        step="6"
+        value="36"
+      >
+
+      <p class="range-value">
+        <span id="loanTenureValue">36</span> Months
+      </p>
+
+      <button id="calculateEmi" class="primary-btn">
+        Calculate EMI
+      </button>
+
     </div>
 
-  </section>
+    <!-- RIGHT CARD -->
+
+    <div class="emi-result">
+
+      <p>Estimated Monthly EMI</p>
+
+      <h2>₹ <span id="monthlyEMI">0</span></h2>
+
+      <div class="emi-summary">
+
+        <div>
+          <span>Loan Amount</span>
+          <strong>₹ <span id="loanAmount">0</span></strong>
+        </div>
+
+        <div>
+          <span>Total Interest</span>
+          <strong>₹ <span id="interestAmount">0</span></strong>
+        </div>
+
+        <div>
+          <span>Total Payment</span>
+          <strong>₹ <span id="totalAmount">0</span></strong>
+        </div>
+
+      </div>
+
+      <div class="finance-note">
+        ✔ Finance available through Honda partner banks.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- ================= EMI RESULT ================= -->
+
+    <div class="emi-result">
+
+      <p>Estimated Monthly EMI</p>
+
+      <h2 id="emiAmount">₹ 0</h2>
+
+      <div class="emi-summary">
+
+        <div>
+          <span>Loan Amount</span>
+          <strong id="loanAmount">₹ 0</strong>
+        </div>
+
+        <div>
+          <span>Total Interest</span>
+          <strong id="totalInterest">₹ 0</strong>
+        </div>
+
+        <div>
+          <span>Total Payment</span>
+          <strong id="totalPayment">₹ 0</strong>
+        </div>
+
+      </div>
+
+      <div class="finance-note">
+        ✔ Finance available through Honda partner banks.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
   <!-- ================= CONTACT PLACEHOLDER ================= -->
 
@@ -589,8 +757,9 @@
 
 <script src="js/app.js"></script>
 <script src="js/bikes.js"></script>
-<script src="js/ui.js"></script>
 <script src="js/booking.js"></script>
+<script src="js/emi.js"></script>
+<script src="js/ui.js"></script>
 
 </body>
 </html>

@@ -1,7 +1,5 @@
 /* ---------- CINEMATIC INTRO ---------- */
-
 #intro-screen{
-
     position:fixed;
     inset:0;
     background:#000;
@@ -9,505 +7,319 @@
     align-items:center;
     justify-content:center;
     flex-direction:column;
+    overflow:hidden;
     z-index:9999;
-    transition:1s;
+    transition:opacity .8s ease, visibility .8s ease;
 }
 
 #skipIntro{
-
     position:absolute;
     top:30px;
     right:40px;
-
     padding:12px 24px;
-
-    background:rgba(255,255,255,.1);
-    color:white;
-    border:1px solid rgba(255,255,255,.2);
     border-radius:40px;
-    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);
+    color:#fff;
+    backdrop-filter:blur(12px);
+    cursor:pointer;
+    z-index:20;
+    transition:.3s;
 }
-
-#skipIntro:hover{
-
-    background:var(--red);
-
-}
+#skipIntro:hover{background:var(--red);}
 
 .garage-door{
-
     position:absolute;
     inset:0;
     background:linear-gradient(#0b0b0b,#171717);
     animation:garageOpen 4s ease forwards;
+    pointer-events:none;
+    z-index:1;
 }
 
 .intro-logo{
-
     position:relative;
-    z-index:5;
+    z-index:10;
     text-align:center;
-
 }
-
 .intro-logo h2{
-
     font-size:4rem;
     color:var(--red);
     letter-spacing:5px;
     font-family:'Bebas Neue',sans-serif;
 }
-
 .intro-logo p{
-
     color:#ddd;
     letter-spacing:8px;
     text-transform:uppercase;
-
 }
 
 @keyframes garageOpen{
-
-    0%{
-
-        transform:translateY(0);
-
-    }
-
-    100%{
-
-        transform:translateY(-100%);
-
-    }
-
+    from{transform:translateY(0);}
+    to{transform:translateY(-100%);}
 }
 
 /* ---------- NAVBAR ---------- */
 
 .navbar{
-
     width:100%;
-    padding:22px 8%;
+    padding:20px 8%;
     display:flex;
     justify-content:space-between;
     align-items:center;
-
     position:fixed;
     top:0;
-
-    background:rgba(0,0,0,.2);
-    backdrop-filter:blur(20px);
-
-    z-index:99;
+    left:0;
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(255,255,255,.05);
+    z-index:1000;
+    transition:background .35s ease,padding .35s ease;
+}
+.navbar.scrolled{
+    background:rgba(8,8,8,.92);
+    box-shadow:0 8px 30px rgba(0,0,0,.35);
 }
 
-.logo{
+.logo{font-size:2rem;font-weight:700;}
+.logo span{color:var(--red);}
 
-    font-size:2rem;
-    font-weight:700;
-}
-
-.logo span{
-
-    color:var(--red);
-
-}
-
-nav{
-
-    display:flex;
-    gap:35px;
-}
-
+nav{display:flex;gap:35px;}
 nav a{
-
-    color:white;
+    color:#fff;
     font-weight:500;
     position:relative;
 }
-
 nav a::after{
-
     content:"";
     width:0;
     height:2px;
     background:var(--red);
-
     position:absolute;
     left:0;
     bottom:-6px;
-
     transition:.3s;
 }
-
-nav a:hover::after{
-
-    width:100%;
-
-}
+nav a:hover::after{width:100%;}
 
 .nav-btn{
-
     background:var(--red);
-    color:white;
+    color:#fff;
     padding:12px 24px;
     border-radius:30px;
     font-weight:600;
+    transition:.3s;
 }
-
-.nav-btn:hover{
-
-    transform:translateY(-3px);
-}
+.nav-btn:hover{transform:translateY(-3px);}
 
 /* ---------- HERO ---------- */
 
 .hero{
-
-    height:100vh;
-
+    min-height:100vh;
     display:grid;
     grid-template-columns:1fr 1fr;
-
     align-items:center;
-
-    padding:0 8%;
-
+    padding:120px 8% 80px;
     position:relative;
     overflow:hidden;
+    background:
+        radial-gradient(circle at 75% 30%, rgba(214,0,28,.35), transparent 35%),
+        radial-gradient(circle at 80% 70%, rgba(255,40,40,.15), transparent 30%),
+        linear-gradient(180deg,#000 0%,#090909 45%,#120000 100%);
 }
 
 .hero::before{
-
     content:"";
     position:absolute;
     inset:0;
-
     background:
-    radial-gradient(circle at right,#D6001C33,transparent 55%),
-    linear-gradient(#00000066,#000000dd);
-
+      radial-gradient(circle at right,#D6001C33,transparent 55%),
+      linear-gradient(#00000066,#000000dd);
     z-index:0;
 }
 
-.hero-content{
-
-    position:relative;
-    z-index:3;
-}
+.hero-content{position:relative;z-index:3;}
 
 .sub-title{
-
     color:var(--red);
     letter-spacing:5px;
     margin-bottom:20px;
 }
 
 .hero h1{
-
     font-size:7rem;
     line-height:.9;
     font-family:'Bebas Neue',sans-serif;
 }
-
 .hero h1 span{
-
+    display:block;
     color:var(--red);
 }
 
 .hero-description{
-
     margin:25px 0;
     color:#cfcfcf;
-    max-width:480px;
+    max-width:520px;
+    line-height:1.8;
 }
 
 .hero-buttons{
-
     display:flex;
     gap:20px;
+    flex-wrap:wrap;
 }
 
 .primary-btn{
-
     background:var(--red);
-    color:white;
+    color:#fff;
     padding:16px 36px;
     border-radius:40px;
 }
-
 .secondary-btn{
-
     background:transparent;
     border:2px solid var(--red);
-    color:white;
+    color:#fff;
     padding:16px 36px;
     border-radius:40px;
 }
 
 .hero-bike{
-
     position:relative;
     z-index:2;
+    display:flex;
+    justify-content:center;
 }
-
 .hero-bike img{
-
-    width:700px;
+    width:min(700px,100%);
+    display:block;
+    object-fit:contain;
     animation:floatBike 5s ease-in-out infinite;
 }
-
 @keyframes floatBike{
-
-    50%{
-
-        transform:translateY(-18px);
-
-    }
-
+    50%{transform:translateY(-18px);}
 }
 
-/* ===========================================
-   WHY KRISHNA HONDA
-=========================================== */
+/* ---------- PERFORMANCE STATS ---------- */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:60px 8%;
+}
+.card{
+    background:#101010;
+    border:1px solid #202020;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+.card h2{
+    color:var(--red);
+    font-size:2rem;
+}
+
+/* ---------- WHY KRISHNA HONDA ---------- */
 
 .why-honda{
-
     padding:120px 8%;
     background:#050505;
-
 }
 
 .section-heading{
-
     text-align:center;
     margin-bottom:70px;
-
 }
-
 .section-subtitle{
-
     color:#D6001C;
     letter-spacing:4px;
     font-size:.9rem;
     margin-bottom:15px;
     text-transform:uppercase;
-
 }
-
 .section-heading h2{
-
     font-size:3rem;
     margin-bottom:20px;
-    font-weight:700;
-
 }
-
 .section-description{
-
     max-width:700px;
     margin:auto;
     color:#AFAFAF;
     line-height:1.8;
-
 }
 
-/* FEATURE GRID */
-
 .features-grid{
-
     display:grid;
     grid-template-columns:repeat(2,1fr);
     gap:30px;
-
 }
-
 .feature-card{
-
     padding:35px;
-
     border-radius:24px;
-
-    background:linear-gradient(
-        180deg,
-        rgba(255,255,255,.05),
-        rgba(255,255,255,.02)
-    );
-
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
     border:1px solid rgba(255,255,255,.08);
-
     backdrop-filter:blur(18px);
-
     transition:.4s ease;
-
-    position:relative;
     overflow:hidden;
-
 }
-
-.feature-card::before{
-
-    content:"";
-    position:absolute;
-    inset:0;
-
-    background:linear-gradient(
-        120deg,
-        transparent,
-        rgba(214,0,28,.08),
-        transparent
-    );
-
-    transform:translateX(-100%);
-    transition:.6s;
-
-}
-
-.feature-card:hover::before{
-
-    transform:translateX(100%);
-
-}
-
 .feature-card:hover{
-
     transform:translateY(-10px);
-
     border-color:#D6001C;
-
     box-shadow:0 20px 40px rgba(214,0,28,.18);
-
 }
 
 .feature-icon{
-
     width:70px;
     height:70px;
-
     border-radius:50%;
-
     background:#1A1A1A;
-
     display:flex;
     align-items:center;
     justify-content:center;
-
     margin-bottom:25px;
-
 }
-
 .feature-icon i{
-
     color:#D6001C;
     font-size:2rem;
-
 }
-
-.feature-card h3{
-
-    margin-bottom:15px;
-    font-size:1.3rem;
-
-}
-
 .feature-card p{
-
     color:#BEBEBE;
     line-height:1.8;
-
 }
-
-/* DEALERSHIP STATS */
 
 .dealer-stats{
-
     display:grid;
     grid-template-columns:repeat(4,1fr);
-
     gap:25px;
-
     margin-top:80px;
-
 }
-
 .dealer-card{
-
     padding:30px 20px;
     text-align:center;
-
     background:#101010;
-
     border:1px solid rgba(255,255,255,.08);
-
     border-radius:20px;
-
     transition:.35s;
-
 }
-
 .dealer-card:hover{
-
     transform:translateY(-8px);
-
     border-color:#D6001C;
-
-    box-shadow:0 15px 35px rgba(214,0,28,.18);
-
 }
-
 .dealer-card h2{
-
     font-size:2.7rem;
     color:#D6001C;
-    margin-bottom:12px;
-
 }
-
 .dealer-card p{
-
     color:#BDBDBD;
-    letter-spacing:1px;
-
 }
 
-/* ---------- STATS ---------- */
-
-.stats{
-
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-
-    padding:60px 8%;
-}
-
-.card{
-
-    background:#101010;
-    border:1px solid #202020;
-
-    padding:30px;
-
-    border-radius:20px;
-
-    text-align:center;
-}
-
-.card h2{
-
-    color:var(--red);
-    font-size:2rem;
-}
-
-/* =========================================
-   LATEST OFFERS
-========================================= */
+/* ---------- OFFERS ---------- */
 
 .offers{
     padding:120px 8%;
     background:linear-gradient(180deg,#050505,#0d0000);
 }
-
 .offer-banner{
     display:grid;
     grid-template-columns:2fr 1fr;
@@ -518,62 +330,44 @@ nav a:hover::after{
     margin-bottom:60px;
     align-items:center;
 }
-
 .offer-tag{
     display:inline-block;
-    background:white;
+    background:#fff;
     color:#D6001C;
     padding:8px 18px;
     border-radius:30px;
     font-weight:700;
     margin-bottom:20px;
 }
-
 .offer-content h2{
     font-size:3rem;
-    margin-bottom:20px;
-    color:white;
+    color:#fff;
 }
-
 .offer-content p{
     color:#eee;
     line-height:1.7;
-    margin-bottom:30px;
 }
-
-.offer-timer{
-    text-align:center;
-}
-
 .countdown{
     display:grid;
     grid-template-columns:repeat(2,1fr);
     gap:15px;
 }
-
 .countdown div{
     background:rgba(255,255,255,.08);
     border-radius:20px;
     padding:20px;
+    text-align:center;
 }
-
 .countdown span{
     font-size:2rem;
-    color:white;
+    color:#fff;
     font-weight:700;
 }
-
-.countdown p{
-    color:#ddd;
-    margin-top:5px;
-}
-
 .offers-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
     gap:25px;
 }
-
 .offer-card{
     background:#101010;
     border:1px solid rgba(255,255,255,.08);
@@ -581,27 +375,107 @@ nav a:hover::after{
     padding:30px;
     transition:.35s;
 }
-
 .offer-card:hover{
     transform:translateY(-8px);
     border-color:#D6001C;
     box-shadow:0 0 25px rgba(214,0,28,.25);
 }
 
-.offer-card h3{
-    color:white;
-    margin:15px 0;
+/* ---------- PERFORMANCE FIX ---------- */
+
+.hero-bike img,
+.feature-card,
+.bike-card,
+.offer-card,
+.dealer-card,
+.booking-card{
+    transform:translateZ(0);
+    will-change:transform;
+    backface-visibility:hidden;
 }
 
-.offer-card p{
-    color:#bdbdbd;
-    line-height:1.6;
+.hero,
+.stats,
+.why-honda,
+.featured-bikes,
+.offers,
+.service-section,
+.booking-dashboard{
+    contain:layout paint;
 }
 
-.offer-type{
-    color:#D6001C;
-    font-size:.8rem;
-    letter-spacing:2px;
-    text-transform:uppercase;
-    font-weight:600;
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width:992px){
+
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:50px;
+        padding:120px 6% 60px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:5rem;
+    }
+
+    .stats,
+    .features-grid,
+    .dealer-stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .offer-banner{
+        grid-template-columns:1fr;
+    }
+}
+
+@media (max-width:768px){
+
+    .navbar{
+        padding:18px 5%;
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    nav{
+        width:100%;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:18px;
+    }
+
+    .hero h1{
+        font-size:3.8rem;
+    }
+
+    .hero-description{
+        max-width:100%;
+    }
+
+    .stats,
+    .features-grid,
+    .dealer-stats{
+        grid-template-columns:1fr;
+    }
+
+    .hero-bike img{
+        width:100%;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .primary-btn,
+    .secondary-btn{
+        width:100%;
+        max-width:280px;
+        justify-content:center;
+    }
 }
