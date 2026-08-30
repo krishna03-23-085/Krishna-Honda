@@ -479,3 +479,206 @@ nav a:hover::after{width:100%;}
         justify-content:center;
     }
 }
+
+/* =========================================     PREMIUM FEATURED VEHICLES     ========================================= */
+
+.featured-bikes{
+    padding:120px 8%;
+    background:#050505;
+}
+
+.bike-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:32px;
+    margin-top:60px;
+}
+
+.bike-card{
+    background:linear-gradient(180deg,#111,#070707);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:28px;
+    overflow:hidden;
+    transition:.4s ease;
+    position:relative;
+}
+
+.bike-card:hover{
+    transform:translateY(-10px);
+    border-color:#D6001C;
+    box-shadow:0 20px 45px rgba(214,0,28,.22);
+}
+
+.bike-tag{
+    position:absolute;
+    top:18px;
+    left:18px;
+    background:#D6001C;
+    color:#fff;
+    padding:8px 16px;
+    border-radius:25px;
+    font-size:.75rem;
+    letter-spacing:2px;
+    z-index:5;
+}
+
+.bike-image{
+    width:100%;
+    height:240px;
+    object-fit:contain;
+    padding:25px;
+    background:radial-gradient(circle,#220004,#000);
+    transition:.4s;
+}
+
+.bike-card:hover .bike-image{
+    transform:scale(1.05);
+}
+
+.bike-content{
+    padding:28px;
+}
+
+.bike-category{
+    color:#D6001C;
+    font-size:.8rem;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.bike-content h2{
+    margin:8px 0;
+    font-size:2rem;
+}
+
+.starting-price{
+    color:#fff;
+    margin-bottom:18px;
+}
+
+/* Specs */
+
+.spec-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+    margin-bottom:25px;
+}
+
+.spec{
+    background:#151515;
+    padding:14px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.spec i{
+    color:#D6001C;
+}
+
+/* Colors */
+
+.bike-colors{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.color{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    border:2px solid #fff;
+}
+
+.red{background:#D6001C;}
+.black{background:#111;}
+.blue{background:#005CFF;}
+.white{background:#fff;}
+.grey{background:#888;}
+
+/* Variants */
+
+.variant-list{
+    background:#101010;
+    padding:20px;
+    border-radius:18px;
+    margin-bottom:22px;
+}
+
+.variant-list h4{
+    margin-bottom:12px;
+}
+
+.variant-row{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+.variant-row:last-child{
+    border-bottom:none;
+}
+
+.variant-row strong{
+    color:#D6001C;
+}
+
+/* EMI */
+
+.emi-box{
+    background:linear-gradient(90deg,#D6001C,#7A0010);
+    padding:18px;
+    border-radius:18px;
+    margin-bottom:20px;
+}
+
+.emi-box p{
+    font-size:.8rem;
+    opacity:.85;
+}
+
+.emi-box h3{
+    margin-top:6px;
+    color:white;
+}
+
+/* Buttons */
+
+.bike-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.details-btn,
+.ride-btn{
+    flex:1;
+    padding:14px;
+    border-radius:40px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.details-btn{
+    background:transparent;
+    border:2px solid #D6001C;
+    color:#fff;
+}
+
+.details-btn:hover{
+    background:#D6001C;
+}
+
+.ride-btn{
+    background:#D6001C;
+    color:#fff;
+}
+
+.ride-btn:hover{
+    transform:translateY(-3px);
+}

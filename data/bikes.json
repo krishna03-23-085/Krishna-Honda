@@ -1,189 +1,468 @@
+
 [
   {
     "id": 1,
-    "category": "Scooter",
     "name": "Honda Activa 6G",
-    "price": 79651,
-    "engine": "109.51cc",
-    "mileage": "59 km/l",
-    "topSpeed": "85 km/h",
+    "category": "Scooter",
     "badge": "Best Seller",
-    "image": "images/bikes/activa6g.png"
+    "price": 79651,
+    "engine": "109.51 cc",
+    "power": "7.84 PS @ 8000 rpm",
+    "torque": "8.90 Nm @ 5500 rpm",
+    "mileage": "59 km/l",
+    "tank": "5.3 L",
+    "transmission": "CVT Automatic",
+    "topSpeed": "85 km/h",
+    "image": "assets/bikes/scooters/activa-6g.png",
+    "colors": [
+      "Pearl Precious White",
+      "Rebel Red Metallic",
+      "Pearl Siren Blue",
+      "Mat Axis Grey Metallic",
+      "Pearl Night Star Black"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 79651 },
+      { "name": "DLX", "price": 83151 },
+      { "name": "H-Smart", "price": 86651 }
+    ]
   },
+
   {
     "id": 2,
-    "category": "Scooter",
     "name": "Honda Activa 125",
-    "price": 95000,
-    "engine": "123.92cc",
-    "mileage": "55 km/l",
+    "category": "Scooter",
+    "badge": "Premium Scooter",
+    "price": 95702,
+    "engine": "123.92 cc",
+    "power": "8.30 PS @ 6500 rpm",
+    "torque": "10.50 Nm @ 5000 rpm",
+    "mileage": "47 km/l",
+    "tank": "5.3 L",
+    "transmission": "CVT Automatic",
     "topSpeed": "90 km/h",
-    "badge": "Smart Key",
-    "image": "images/bikes/activa125.png"
+    "image": "assets/bikes/scooters/activa-125.png",
+    "colors": [
+      "Pearl Deep Ground Gray",
+      "Pearl Precious White",
+      "Rebel Red Metallic",
+      "Midnight Blue Metallic",
+      "Black"
+    ],
+    "variants": [
+      { "name": "Drum", "price": 95702 },
+      { "name": "Disc", "price": 99852 },
+      { "name": "H-Smart", "price": 104321 }
+    ]
   },
+
   {
     "id": 3,
-    "category": "Scooter",
     "name": "Honda Dio",
-    "price": 75629,
-    "engine": "109.51cc",
-    "mileage": "58 km/l",
-    "topSpeed": "83 km/h",
+    "category": "Scooter",
     "badge": "Youth Choice",
-    "image": "images/bikes/dio.png"
+    "price": 75629,
+    "engine": "109.51 cc",
+    "power": "7.84 PS @ 8000 rpm",
+    "torque": "9.03 Nm @ 5500 rpm",
+    "mileage": "55 km/l",
+    "tank": "5.3 L",
+    "transmission": "CVT Automatic",
+    "topSpeed": "83 km/h",
+    "image": "assets/bikes/scooters/dio.png",
+    "colors": [
+      "Sports Red",
+      "Pearl Deep Ground Gray",
+      "Mat Sangria Red Metallic",
+      "Black",
+      "Pearl Igneous Black"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 75629 },
+      { "name": "DLX", "price": 81629 }
+    ]
   },
+
   {
     "id": 4,
-    "category": "Scooter",
     "name": "Honda Dio 125",
+    "category": "Scooter",
+    "badge": "Family Scooter",
     "price": 91851,
-    "engine": "123.92cc",
-    "mileage": "52 km/l",
+    "engine": "123.92 cc",
+    "power": "8.30 PS @ 6250 rpm",
+    "torque": "10.40 Nm @ 5000 rpm",
+    "mileage": "48 km/l",
+    "tank": "5.3 L",
+    "transmission": "CVT Automatic",
     "topSpeed": "95 km/h",
-    "badge": "125cc Scooter",
-    "image": "images/bikes/dio125.png"
+    "image": "assets/bikes/scooters/dio-125.png",
+    "colors": [
+      "Pearl Siren Blue",
+      "Sports Red",
+      "Mat Marvel Blue Metallic",
+      "Pearl Deep Ground Gray",
+      "Black"
+    ],
+    "variants": [
+      { "name": "DLX", "price": 91851 },
+      { "name": "H-Smart", "price": 97521 }
+    ]
   },
+
   {
     "id": 5,
-    "category": "EV",
-    "name": "Honda Activa e:",
-    "price": 117000,
-    "engine": "Electric",
-    "mileage": "102 km Range",
-    "topSpeed": "80 km/h",
+    "name": "Honda Activa e",
+    "category": "Electric",
     "badge": "Electric",
-    "image": "images/bikes/activa-e.png"
+    "price": 117000,
+    "engine": "Permanent Magnet Electric Motor",
+    "power": "6 kW",
+    "torque": "22 Nm",
+    "mileage": "102 km/charge",
+    "tank": "Battery: 1.5 kWh x2",
+    "transmission": "Automatic",
+    "topSpeed": "80 km/h",
+    "image": "assets/bikes/electric/activa-e.png",
+    "colors": [
+      "Pearl Serenity White",
+      "Pearl Misty Blue",
+      "Mat Foggy Silver",
+      "Black"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 117000 },
+      { "name": "RoadSync Duo", "price": 152000 }
+    ]
   },
+
   {
     "id": 6,
-    "category": "EV",
     "name": "Honda QC1",
-    "price": 90000,
-    "engine": "Electric",
-    "mileage": "80 km Range",
-    "topSpeed": "50 km/h",
+    "category": "Electric",
     "badge": "Affordable EV",
-    "image": "images/bikes/qc1.png"
+    "price": 90000,
+    "engine": "Hub Mounted Electric Motor",
+    "power": "1.8 kW",
+    "torque": "77 Nm",
+    "mileage": "80 km/charge",
+    "tank": "Battery: 1.5 kWh",
+    "transmission": "Automatic",
+    "topSpeed": "50 km/h",
+    "image": "assets/bikes/electric/qc1.png",
+    "colors": [
+      "Pearl White",
+      "Blue",
+      "Black",
+      "Silver"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 90000 }
+    ]
   },
+
   {
     "id": 7,
-    "category": "Commuter",
-    "name": "Honda Shine 100",
-    "price": 66900,
-    "engine": "98.98cc",
-    "mileage": "65 km/l",
-    "topSpeed": "85 km/h",
-    "badge": "Budget Ride",
-    "image": "images/bikes/shine100.png"
+    "name": "Honda SP125",
+    "category": "Motorcycle",
+    "badge": "Mileage King",
+    "price": 92831,
+    "engine": "123.94 cc",
+    "power": "10.87 PS @ 7500 rpm",
+    "torque": "10.90 Nm @ 6000 rpm",
+    "mileage": "63 km/l",
+    "tank": "11 L",
+    "transmission": "5-Speed Manual",
+    "topSpeed": "100 km/h",
+    "image": "assets/bikes/motorcycles/sp125.png",
+    "colors": [
+      "Black",
+      "Imperial Red Metallic",
+      "Mat Axis Grey Metallic",
+      "Pearl Siren Blue"
+    ],
+    "variants": [
+      { "name": "Drum", "price": 92831 },
+      { "name": "Disc", "price": 101450 }
+    ]
   },
+
   {
     "id": 8,
-    "category": "Commuter",
     "name": "Honda Shine 125",
-    "price": 85900,
-    "engine": "123.94cc",
-    "mileage": "64 km/l",
-    "topSpeed": "100 km/h",
-    "badge": "Best 125cc",
-    "image": "images/bikes/shine125.png"
+    "category": "Motorcycle",
+    "badge": "Best Commuter",
+    "price": 85790,
+    "engine": "123.94 cc",
+    "power": "10.74 PS @ 7500 rpm",
+    "torque": "11 Nm @ 6000 rpm",
+    "mileage": "55 km/l",
+    "tank": "10.5 L",
+    "transmission": "5-Speed Manual",
+    "topSpeed": "95 km/h",
+    "image": "assets/bikes/motorcycles/shine-125.png",
+    "colors": [
+      "Geny Gray Metallic",
+      "Mat Axis Grey Metallic",
+      "Black",
+      "Rebel Red Metallic"
+    ],
+    "variants": [
+      { "name": "Drum", "price": 85790 },
+      { "name": "Disc", "price": 90441 }
+    ]
   },
+
   {
     "id": 9,
-    "category": "Commuter",
-    "name": "Honda SP125",
-    "price": 89900,
-    "engine": "123.94cc",
-    "mileage": "63 km/l",
-    "topSpeed": "105 km/h",
-    "badge": "Sporty Commuter",
-    "image": "images/bikes/sp125.png"
+    "name": "Honda Unicorn",
+    "category": "Motorcycle",
+    "badge": "Premium Commuter",
+    "price": 115412,
+    "engine": "162.71 cc",
+    "power": "13.18 PS @ 7500 rpm",
+    "torque": "14.58 Nm @ 5500 rpm",
+    "mileage": "50 km/l",
+    "tank": "13 L",
+    "transmission": "5-Speed Manual",
+    "topSpeed": "106 km/h",
+    "image": "assets/bikes/motorcycles/unicorn.png",
+    "colors": [
+      "Pearl Igneous Black",
+      "Mat Axis Grey Metallic",
+      "Imperial Red Metallic"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 115412 }
+    ]
   },
+
   {
     "id": 10,
-    "category": "Commuter",
-    "name": "Honda Livo",
-    "price": 81000,
-    "engine": "109.51cc",
-    "mileage": "60 km/l",
-    "topSpeed": "95 km/h",
-    "badge": "Daily Ride",
-    "image": "images/bikes/livo.png"
+    "name": "Honda Hornet 2.0",
+    "category": "Motorcycle",
+    "badge": "Naked Sport",
+    "price": 149598,
+    "engine": "184.40 cc",
+    "power": "17.26 PS @ 8500 rpm",
+    "torque": "15.90 Nm @ 6000 rpm",
+    "mileage": "42 km/l",
+    "tank": "12 L",
+    "transmission": "5-Speed Manual",
+    "topSpeed": "130 km/h",
+    "image": "assets/bikes/motorcycles/hornet-2.png",
+    "colors": [
+      "Pearl Igneous Black",
+      "Mat Axis Grey Metallic",
+      "Athletic Blue Metallic",
+      "Sports Red"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 149598 }
+    ]
   },
-  {
-    "id": 11,
-    "category": "Commuter",
-    "name": "Honda Unicorn",
-    "price": 114000,
-    "engine": "162.71cc",
-    "mileage": "60 km/l",
-    "topSpeed": "106 km/h",
-    "badge": "Reliable Choice",
-    "image": "images/bikes/unicorn.png"
-  },
+
+ {
+  "id": 11,
+  "name": "Honda CB300F",
+  "category": "BigWing",
+  "badge": "BigWing Premium",
+  "price": 170001,
+  "engine": "293.52 cc",
+  "power": "24.40 PS @ 7500 rpm",
+  "torque": "25.60 Nm @ 5500 rpm",
+  "mileage": "30 km/l",
+  "tank": "14.1 L",
+  "transmission": "6-Speed Manual",
+  "topSpeed": "150 km/h",
+  "image": "assets/bikes/bigwing/cb300f.png",
+  "colors": [
+    "Sports Red",
+    "Matte Massive Grey Metallic",
+    "Pearl Spartan Red"
+  ],
+  "variants": [
+    { "name": "Standard", "price": 170001 },
+    { "name": "Flex Fuel", "price": 175001 }
+  ]
+},
+
   {
     "id": 12,
-    "category": "Commuter",
-    "name": "Honda SP160",
-    "price": 119000,
-    "engine": "162.71cc",
-    "mileage": "55 km/l",
-    "topSpeed": "110 km/h",
-    "badge": "Premium Commuter",
-    "image": "images/bikes/sp160.png"
+    "name": "Honda NX200",
+    "category": "Motorcycle",
+    "badge": "Adventure Touring",
+    "price": 169967,
+    "engine": "184.40 cc",
+    "power": "17.26 PS @ 8500 rpm",
+    "torque": "15.90 Nm @ 6000 rpm",
+    "mileage": "40 km/l",
+    "tank": "12 L",
+    "transmission": "5-Speed Manual",
+    "topSpeed": "125 km/h",
+    "image": "assets/bikes/motorcycles/nx200.png",
+    "colors": [
+      "Athletic Blue Metallic",
+      "Pearl Igneous Black",
+      "Radiant Red Metallic"
+    ],
+    "variants": [
+      { "name": "Standard", "price": 169967 }
+    ]
   },
+
   {
     "id": 13,
-    "category": "Sports",
-    "name": "Honda Hornet 2.0",
-    "price": 158000,
-    "engine": "184.4cc",
-    "mileage": "45 km/l",
+    "name": "Honda CB350RS",
+    "category": "BigWing",
+    "badge": "BigWing Premium",
+    "price": 215500,
+    "engine": "348.36 cc",
+    "power": "21.07 PS @ 5500 rpm",
+    "torque": "30 Nm @ 3000 rpm",
+    "mileage": "35 km/l",
+    "tank": "15 L",
+    "transmission": "5-Speed Manual",
     "topSpeed": "130 km/h",
-    "badge": "Street Fighter",
-    "image": "images/bikes/hornet2.png"
+    "image": "assets/bikes/bigwing/cb350rs.png",
+    "colors": [
+      "Matte Grey Metallic",
+      "Pearl Deep Ground Gray",
+      "Black",
+      "Blue"
+    ],
+    "variants": [
+      { "name": "DLX", "price": 215500 },
+      { "name": "DLX Pro", "price": 218850 }
+    ]
   },
+
   {
     "id": 14,
-    "category": "Sports",
-    "name": "Honda CB125 Hornet",
-    "price": 112000,
-    "engine": "123.94cc",
-    "mileage": "55 km/l",
-    "topSpeed": "115 km/h",
-    "badge": "New Launch",
-    "image": "images/bikes/cb125hornet.png"
-  },
-  {
-    "id": 15,
-    "category": "BigWing",
-    "name": "Honda CB350",
-    "price": 200000,
-    "engine": "348.36cc",
-    "mileage": "35 km/l",
-    "topSpeed": "135 km/h",
-    "badge": "Classic Roadster",
-    "image": "images/bikes/cb350.png"
-  },
-  {
-    "id": 16,
-    "category": "BigWing",
     "name": "Honda Hness CB350",
-    "price": 197000,
-    "engine": "348.36cc",
-    "mileage": "35 km/l",
-    "topSpeed": "135 km/h",
-    "badge": "BigWing Exclusive",
-    "image": "images/bikes/hness350.png"
-  },
-  {
-    "id": 17,
     "category": "BigWing",
-    "name": "Honda CB350RS",
-    "price": 202000,
-    "engine": "348.36cc",
+    "badge": "Modern Classic",
+    "price": 210500,
+    "engine": "348.36 cc",
+    "power": "21.07 PS @ 5500 rpm",
+    "torque": "30 Nm @ 3000 rpm",
     "mileage": "35 km/l",
-    "topSpeed": "140 km/h",
-    "badge": "Neo Sports Cafe",
-    "image": "images/bikes/cb350rs.png"
-  }
+    "tank": "15 L",
+    "transmission": "5-Speed Manual",
+    "topSpeed": "125 km/h",
+    "image": "assets/bikes/bigwing/hness-cb350.png",
+    "colors": [
+      "Pearl Nightstar Black",
+      "Athletic Blue Metallic",
+      "Precious Red Metallic",
+      "Matte Marshal Green Metallic"
+    ],
+    "variants": [
+      { "name": "DLX", "price": 210500 },
+      { "name": "DLX Pro", "price": 215500 }
+    ]
+  },
+
+  {
+  "id": 15,
+  "name": "Honda Shine 100",
+  "category": "Motorcycle",
+  "badge": "100cc Commuter",
+  "price": 69900,
+  "engine": "98.98 cc",
+  "power": "7.38 PS @ 7500 rpm",
+  "torque": "8.05 Nm @ 5000 rpm",
+  "mileage": "65 km/l",
+  "tank": "9 L",
+  "transmission": "4-Speed Manual",
+  "topSpeed": "90 km/h",
+  "image": "assets/bikes/motorcycles/shine-100.png",
+  "colors": [
+    "Black with Red",
+    "Black with Blue",
+    "Black with Gold",
+    "Black with Green",
+    "Black with Grey"
+  ],
+  "variants": [
+    { "name": "Standard", "price": 69900 }
+  ]
+},
+
+{
+  "id": 16,
+  "name": "Honda Livo",
+  "category": "Motorcycle",
+  "badge": "Stylish Commuter",
+  "price": 83900,
+  "engine": "109.51 cc",
+  "power": "8.79 PS @ 7500 rpm",
+  "torque": "9.30 Nm @ 5500 rpm",
+  "mileage": "60 km/l",
+  "tank": "9 L",
+  "transmission": "4-Speed Manual",
+  "topSpeed": "92 km/h",
+  "image": "assets/bikes/motorcycles/livo.png",
+  "colors": [
+    "Athletic Blue Metallic",
+    "Black",
+    "Mat Crust Metallic",
+    "Imperial Red Metallic"
+  ],
+  "variants": [
+    { "name": "Drum", "price": 83900 },
+    { "name": "Disc", "price": 87900 }
+  ]
+},
+
+{
+  "id": 17,
+  "name": "Honda SP160",
+  "category": "Motorcycle",
+  "badge": "160cc Sport Commuter",
+  "price": 123900,
+  "engine": "162.71 cc",
+  "power": "13.46 PS @ 7500 rpm",
+  "torque": "14.58 Nm @ 5500 rpm",
+  "mileage": "50 km/l",
+  "tank": "12 L",
+  "transmission": "5-Speed Manual",
+  "topSpeed": "110 km/h",
+  "image": "assets/bikes/motorcycles/sp160.png",
+  "colors": [
+    "Pearl Spartan Red",
+    "Pearl Igneous Black",
+    "Matte Axis Grey Metallic",
+    "Athletic Blue Metallic"
+  ],
+  "variants": [
+    { "name": "Single Disc", "price": 123900 },
+    { "name": "Double Disc", "price": 128900 }
+  ]
+},
+
+{
+  "id": 18,
+  "name": "Honda CB Hornet 125",
+  "category": "Motorcycle",
+  "badge": "Premium 125cc",
+  "price": 101900,
+  "engine": "123.94 cc",
+  "power": "11.14 PS @ 7500 rpm",
+  "torque": "11.20 Nm @ 6000 rpm",
+  "mileage": "60 km/l",
+  "tank": "12 L",
+  "transmission": "5-Speed Manual",
+  "topSpeed": "105 km/h",
+  "image": "assets/bikes/motorcycles/cb-hornet-125.png",
+  "colors": [
+    "Pearl Siren Blue",
+    "Pearl Igneous Black",
+    "Sports Red",
+    "Matte Axis Grey Metallic"
+  ],
+  "variants": [
+    { "name": "Standard", "price": 101900 }
+  ]
+}
 ]

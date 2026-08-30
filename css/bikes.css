@@ -1,173 +1,575 @@
-/* =========================================    FEATURED HONDA BIKES   ========================================= */
 
-.featured-bikes{
-    padding:120px 8%;
-    background:#000;
+/* =========================================
+   KRISHNA HONDA — PREMIUM BIKES SECTION 
+========================================= */
+
+:root{
+    --honda-red:#d6001c;
+    --honda-dark:#0f1115;
+    --card:#171a21;
+    --card2:#1e232d;
+    --text:#ffffff;
+    --muted:#a5adbb;
+    --border:#2d333f;
 }
+
+/* Section */
+
+.bike-section{
+    padding:90px 7%;
+    background:linear-gradient(180deg,#0b0c10,#13151b);
+    color:white;
+}
+
+/* Title */
+
+.section-title{
+    text-align:center;
+    max-width:760px;
+    margin:auto;
+    margin-bottom:50px;
+}
+
+.section-tag{
+    display:inline-block;
+    color:#ff445e;
+    font-size:.85rem;
+    letter-spacing:3px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.section-title h2{
+    font-size:3rem;
+    margin-bottom:15px;
+    font-weight:800;
+}
+
+.section-title p{
+    color:#c5ccd8;
+    line-height:1.8;
+    font-size:1rem;
+}
+
+/* Filter Buttons */
 
 .bike-filter{
     display:flex;
     justify-content:center;
-    align-items:center;
-    gap:15px;
+    gap:14px;
     flex-wrap:wrap;
-    margin:50px 0;
+    margin-bottom:55px;
 }
 
 .filter-btn{
-    padding:12px 24px;
-    border-radius:30px;
-    border:1px solid rgba(255,255,255,.15);
-    background:#111;
-    color:#fff;
+    padding:12px 22px;
+    border-radius:999px;
+    background:#191d25;
+    border:1px solid #333842;
+    color:white;
     cursor:pointer;
     transition:.3s ease;
     font-weight:600;
 }
 
-.filter-btn:hover,
-.filter-btn.active{
-    background:#D6001C;
-    border-color:#D6001C;
+.filter-btn:hover{
+    border-color:var(--honda-red);
+    transform:translateY(-2px);
 }
+
+.filter-btn.active{
+    background:var(--honda-red);
+    border-color:var(--honda-red);
+}
+
+/* Bike Grid */
 
 .bike-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-    gap:35px;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:32px;
 }
 
+/* Card */
+
 .bike-card{
-    position:relative;
-    background:#0d0d0d;
-    border:1px solid rgba(255,255,255,.08);
-    border-radius:24px;
+    background:linear-gradient(180deg,var(--card),var(--card2));
+    border:1px solid var(--border);
+    border-radius:26px;
     overflow:hidden;
-    transition:.35s ease;
+    transition:.35s;
+    position:relative;
 }
 
 .bike-card:hover{
-    transform:translateY(-12px);
-    border-color:#D6001C;
+    transform:translateY(-8px);
     box-shadow:0 20px 45px rgba(214,0,28,.25);
+    border-color:var(--honda-red);
 }
 
-.bike-badge{
+/* Badge */
+
+.bike-tag{
     position:absolute;
     top:18px;
     left:18px;
-    background:#D6001C;
+    background:var(--honda-red);
     color:white;
-    padding:8px 14px;
-    border-radius:20px;
+    padding:7px 14px;
+    border-radius:30px;
     font-size:.75rem;
     font-weight:700;
-    letter-spacing:1px;
+    z-index:2;
 }
+
+/* Bike Image */
 
 .bike-image{
-    height:240px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:25px;
-    background:linear-gradient(180deg,#161616,#080808);
-}
-
-.bike-image img{
     width:100%;
-    max-height:180px;
+    height:240px;
     object-fit:contain;
-    transition:.35s ease;
+    background:#101216;
+    padding:24px;
+    transition:.4s;
 }
 
-.bike-card:hover .bike-image img{
-    transform:scale(1.06);
+.bike-card:hover .bike-image{
+    transform:scale(1.05);
 }
 
-.bike-info{
-    padding:28px;
+/* Content */
+
+.bike-content{
+    padding:24px;
 }
 
-.bike-info h3{
-    font-size:1.55rem;
-    color:white;
-    margin-bottom:12px;
+.bike-category{
+    color:#ff6b80;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:.75rem;
+    margin-bottom:8px;
 }
 
-.bike-info h4{
+.bike-content h2{
     font-size:1.6rem;
-    color:#D6001C;
+    margin-bottom:8px;
+}
+
+.starting-price{
+    color:white;
+    font-size:1.3rem;
     margin-bottom:20px;
 }
 
-.bike-specs{
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
+/* Specs */
+
+.spec-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
     gap:12px;
-    color:#bbb;
-    margin-bottom:25px;
-    font-size:.95rem;
+    margin-bottom:22px;
 }
 
-.bike-specs span{
+.spec{
+    background:#20252f;
+    padding:12px;
+    border-radius:14px;
+    color:#d8dde6;
+    font-size:.9rem;
     display:flex;
     align-items:center;
-    gap:6px;
+    gap:10px;
 }
 
-.bike-specs i{
-    color:#D6001C;
+.spec i{
+    color:var(--honda-red);
 }
+
+/* Colors */
+
+.bike-colors{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:22px;
+}
+
+.bike-colors span{
+    color:#bbb;
+    font-size:.9rem;
+}
+
+.color{
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    border:2px solid white;
+}
+
+.color.white{background:#fff;}
+.color.black{background:#000;}
+.color.red{background:#d6001c;}
+.color.blue{background:#0d63ff;}
+.color.grey{background:#777;}
+
+/* Variants */
+
+.variant-list{
+    margin-bottom:22px;
+}
+
+.variant-list h4{
+    margin-bottom:12px;
+}
+
+.variant-row{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    color:#ddd;
+}
+
+/* EMI */
+
+.emi-box{
+    background:rgba(214,0,28,.12);
+    border:1px solid rgba(214,0,28,.4);
+    border-radius:18px;
+    padding:18px;
+    text-align:center;
+    margin-bottom:22px;
+}
+
+.emi-box p{
+    color:#ff9dad;
+    margin-bottom:5px;
+}
+
+.emi-box h3{
+    color:#ff445e;
+    font-size:1.4rem;
+}
+
+/* Buttons */
 
 .bike-buttons{
     display:flex;
-    gap:12px;
+    gap:14px;
 }
 
-.details-btn,
-.ride-btn{
+.bike-buttons button{
     flex:1;
     padding:14px;
-    border-radius:30px;
+    border:none;
+    border-radius:14px;
     cursor:pointer;
-    transition:.3s ease;
-    font-weight:600;
+    font-weight:700;
+    transition:.3s;
 }
 
 .details-btn{
-    background:transparent;
+    background:var(--honda-red);
     color:white;
-    border:1px solid #D6001C;
 }
 
 .details-btn:hover{
-    background:#D6001C;
+    background:#b30018;
 }
 
 .ride-btn{
-    background:#D6001C;
+    background:transparent;
+    border:1px solid var(--honda-red)!important;
     color:white;
-    border:none;
 }
 
 .ride-btn:hover{
-    background:#ff1836;
+    background:var(--honda-red);
 }
+
+/* Responsive */
 
 @media(max-width:768px){
 
-    .bike-grid{
-        grid-template-columns:1fr;
-    }
+.section-title h2{
+    font-size:2.2rem;
+}
 
-    .bike-buttons{
-        flex-direction:column;
-    }
+.spec-grid{
+    grid-template-columns:1fr;
+}
 
-    .bike-image{
-        height:200px;
+.bike-buttons{
+    flex-direction:column;
+}
+
+.bike-image{
+    height:200px;
+}
+
+}
+
+
+/* ===== Color Swatches ===== */
+
+.color-list{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:10px;
+}
+
+.color-dot{
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    border:2px solid #fff;
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+.color-dot:hover{
+    transform:scale(1.25);
+    box-shadow:0 0 12px rgba(255,255,255,.5);
+}
+
+
+/* =========================================
+   HONDA BIKE DETAILS MODAL
+========================================= */
+
+.bike-modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    backdrop-filter:blur(8px);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    padding:30px;
+    overflow-y:auto;
+}
+
+.bike-modal.show{
+    display:flex;
+    animation:fadeModal .3s ease;
+}
+
+@keyframes fadeModal{
+    from{
+        opacity:0;
     }
+    to{
+        opacity:1;
+    }
+}
+
+.bike-modal-content{
+    width:100%;
+    max-width:1100px;
+    background:#12151d;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:28px;
+    padding:35px;
+    position:relative;
+    box-shadow:0 25px 60px rgba(0,0,0,.5);
+}
+
+.modal-close{
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    font-size:20px;
+    background:#d6001c;
+    color:#fff;
+    transition:.3s;
+}
+
+.modal-close:hover{
+    transform:rotate(90deg);
+    background:#b50018;
+}
+
+/* Layout */
+
+.modal-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center;
+}
+
+/* Image */
+
+.modal-bike-image{
+    width:100%;
+    height:360px;
+    object-fit:contain;
+}
+
+/* Text */
+
+.modal-category{
+    color:#ff5166;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:.8rem;
+    margin-bottom:10px;
+}
+
+.modal-title{
+    font-size:2.2rem;
+    color:#fff;
+    margin-bottom:12px;
+}
+
+.modal-price{
+    font-size:2rem;
+    color:#ff304f;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+/* Specs */
+
+.modal-specs{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.modal-spec{
+    background:#1d222d;
+    padding:15px;
+    border-radius:14px;
+}
+
+.modal-spec small{
+    display:block;
+    color:#9ea8b7;
+    margin-bottom:5px;
+}
+
+.modal-spec strong{
+    color:#fff;
+    font-size:.95rem;
+}
+
+/* Variants */
+
+.modal-variants{
+    margin-top:25px;
+}
+
+.modal-variants h3{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.modal-variant-row{
+    display:flex;
+    justify-content:space-between;
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    color:#ddd;
+}
+
+/* Colors */
+
+.modal-colors{
+    margin-top:25px;
+}
+
+.modal-colors h3{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.modal-color-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.modal-color-chip{
+    background:#20252f;
+    border:1px solid #333;
+    color:#ddd;
+    padding:8px 14px;
+    border-radius:30px;
+    font-size:.8rem;
+}
+
+/* Buttons */
+
+.modal-actions{
+    display:flex;
+    gap:15px;
+    margin-top:30px;
+}
+
+.modal-actions button{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.modal-book{
+    background:#d6001c;
+    color:#fff;
+}
+
+.modal-book:hover{
+    background:#b00018;
+}
+
+.modal-brochure{
+    background:#232833;
+    color:#fff;
+    border:1px solid #444;
+}
+
+.modal-brochure:hover{
+    background:#303744;
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.modal-grid{
+    grid-template-columns:1fr;
+}
+
+.modal-bike-image{
+    height:250px;
+}
+
+.modal-title{
+    font-size:1.7rem;
+}
+
+.modal-price{
+    font-size:1.6rem;
+}
+
+.modal-specs{
+    grid-template-columns:1fr;
+}
+
+.modal-actions{
+    flex-direction:column;
+}
 
 }
